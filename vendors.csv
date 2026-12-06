@@ -1,0 +1,501 @@
+vendor_id,category,business_owner,critical,annual_spend
+V0001,Facilities,Enterprise Services,0,26452.89
+V0002,Customer Support,Technology,1,107386.5
+V0003,Professional Services,Operations,1,66723.96
+V0004,Facilities,Operations,0,41160.64
+V0005,Cloud & IT,Enterprise Services,1,131282.28
+V0006,Professional Services,Technology,0,2100007.02
+V0007,Facilities,Operations,0,465617.71
+V0008,Facilities,Technology,0,2022045.41
+V0009,Cloud & IT,Enterprise Services,0,768411.62
+V0010,Customer Support,Retail Banking,0,1156391.23
+V0011,Payments,Operations,0,181500.43
+V0012,Professional Services,Operations,0,870084.88
+V0013,Customer Support,Technology,0,1089888.18
+V0014,Professional Services,Enterprise Services,0,259286.26
+V0015,Customer Support,Retail Banking,0,904822.8
+V0016,Cloud & IT,Operations,0,911463.23
+V0017,Customer Support,Operations,0,267130.38
+V0018,Cloud & IT,Retail Banking,1,142195.01
+V0019,Professional Services,Retail Banking,0,132914.17
+V0020,Customer Support,Operations,0,537753.79
+V0021,Facilities,Operations,1,700612.94
+V0022,Payments,Retail Banking,0,204479.21
+V0023,Professional Services,Retail Banking,0,503452.11
+V0024,Professional Services,Retail Banking,0,915834.31
+V0025,Facilities,Technology,0,965121.99
+V0026,Cloud & IT,Operations,0,2695429.54
+V0027,Customer Support,Retail Banking,1,1992058.16
+V0028,Cloud & IT,Enterprise Services,1,162523.75
+V0029,Cloud & IT,Retail Banking,1,3115639.02
+V0030,Facilities,Operations,0,272645.0
+V0031,Facilities,Retail Banking,0,1543186.66
+V0032,Professional Services,Technology,0,526910.13
+V0033,Payments,Technology,0,310716.34
+V0034,Payments,Retail Banking,1,66938.76
+V0035,Customer Support,Enterprise Services,0,404852.89
+V0036,Cloud & IT,Enterprise Services,0,87963.61
+V0037,Cloud & IT,Retail Banking,1,1416966.9
+V0038,Customer Support,Technology,0,2593378.24
+V0039,Cloud & IT,Enterprise Services,0,203495.24
+V0040,Facilities,Operations,0,681579.25
+V0041,Customer Support,Operations,1,220151.08
+V0042,Professional Services,Enterprise Services,0,244915.08
+V0043,Facilities,Retail Banking,0,1146178.79
+V0044,Payments,Retail Banking,1,468648.32
+V0045,Professional Services,Operations,0,3313822.27
+V0046,Professional Services,Enterprise Services,0,287662.81
+V0047,Payments,Operations,0,1467792.26
+V0048,Payments,Retail Banking,0,544244.98
+V0049,Facilities,Enterprise Services,0,1173329.29
+V0050,Cloud & IT,Retail Banking,0,298978.39
+V0051,Cloud & IT,Technology,0,463001.36
+V0052,Cloud & IT,Operations,0,430607.05
+V0053,Facilities,Operations,0,194918.57
+V0054,Facilities,Enterprise Services,1,1012861.13
+V0055,Facilities,Retail Banking,0,999763.38
+V0056,Facilities,Operations,0,939318.76
+V0057,Customer Support,Retail Banking,0,2651569.32
+V0058,Customer Support,Retail Banking,0,2407933.05
+V0059,Cloud & IT,Operations,1,323696.25
+V0060,Cloud & IT,Operations,0,737010.6
+V0061,Facilities,Enterprise Services,0,246234.41
+V0062,Customer Support,Retail Banking,0,501666.51
+V0063,Customer Support,Technology,0,252780.2
+V0064,Facilities,Retail Banking,0,2905387.53
+V0065,Customer Support,Retail Banking,0,729465.95
+V0066,Customer Support,Retail Banking,0,384680.33
+V0067,Customer Support,Retail Banking,0,1817514.43
+V0068,Payments,Enterprise Services,0,44905.84
+V0069,Cloud & IT,Operations,0,53342.42
+V0070,Customer Support,Operations,0,1173407.56
+V0071,Cloud & IT,Technology,0,522570.56
+V0072,Payments,Retail Banking,1,644023.78
+V0073,Professional Services,Operations,0,113659.71
+V0074,Cloud & IT,Operations,1,476604.8
+V0075,Cloud & IT,Retail Banking,1,4429779.43
+V0076,Payments,Operations,1,1210591.43
+V0077,Payments,Operations,1,589292.06
+V0078,Facilities,Operations,0,301655.43
+V0079,Customer Support,Operations,1,316782.24
+V0080,Facilities,Technology,0,46999.03
+V0081,Facilities,Enterprise Services,0,649140.5
+V0082,Payments,Technology,1,1239267.97
+V0083,Professional Services,Operations,0,86406.55
+V0084,Cloud & IT,Retail Banking,0,236201.71
+V0085,Cloud & IT,Technology,1,136870.28
+V0086,Cloud & IT,Retail Banking,1,169077.71
+V0087,Facilities,Retail Banking,0,518569.73
+V0088,Customer Support,Retail Banking,0,49372.93
+V0089,Cloud & IT,Operations,0,960969.05
+V0090,Customer Support,Technology,0,1120449.58
+V0091,Cloud & IT,Enterprise Services,1,370936.87
+V0092,Facilities,Operations,0,31927.43
+V0093,Customer Support,Enterprise Services,0,163397.23
+V0094,Payments,Technology,1,1897773.9
+V0095,Payments,Technology,0,23022.02
+V0096,Customer Support,Enterprise Services,0,333608.77
+V0097,Payments,Enterprise Services,1,133519.01
+V0098,Cloud & IT,Enterprise Services,1,1184732.22
+V0099,Cloud & IT,Enterprise Services,1,232669.59
+V0100,Professional Services,Technology,0,762493.62
+V0101,Professional Services,Enterprise Services,0,910734.29
+V0102,Facilities,Retail Banking,0,3685248.16
+V0103,Payments,Technology,1,391117.72
+V0104,Professional Services,Technology,0,739440.28
+V0105,Facilities,Enterprise Services,1,95457.75
+V0106,Facilities,Operations,0,1811118.05
+V0107,Customer Support,Enterprise Services,1,211809.01
+V0108,Payments,Technology,0,263859.07
+V0109,Cloud & IT,Operations,1,477121.96
+V0110,Professional Services,Operations,0,87625.49
+V0111,Customer Support,Operations,0,628849.37
+V0112,Cloud & IT,Retail Banking,1,1417227.28
+V0113,Payments,Enterprise Services,1,674837.5
+V0114,Customer Support,Enterprise Services,1,85153.66
+V0115,Cloud & IT,Retail Banking,0,426688.61
+V0116,Professional Services,Technology,0,1105968.29
+V0117,Facilities,Enterprise Services,0,61958.02
+V0118,Facilities,Retail Banking,0,149905.05
+V0119,Customer Support,Retail Banking,0,1282341.12
+V0120,Customer Support,Retail Banking,0,658095.26
+V0121,Customer Support,Enterprise Services,0,769248.04
+V0122,Customer Support,Enterprise Services,0,3780792.83
+V0123,Cloud & IT,Retail Banking,1,818646.84
+V0124,Payments,Retail Banking,0,1008199.69
+V0125,Cloud & IT,Retail Banking,1,9643745.03
+V0126,Customer Support,Operations,0,386472.11
+V0127,Payments,Operations,1,203277.83
+V0128,Cloud & IT,Retail Banking,0,782755.79
+V0129,Cloud & IT,Technology,1,792454.31
+V0130,Customer Support,Operations,0,273925.94
+V0131,Cloud & IT,Retail Banking,1,157056.87
+V0132,Professional Services,Enterprise Services,0,6204769.72
+V0133,Customer Support,Retail Banking,0,700484.71
+V0134,Payments,Operations,0,218487.94
+V0135,Customer Support,Operations,0,1339120.12
+V0136,Cloud & IT,Retail Banking,0,433627.15
+V0137,Professional Services,Retail Banking,0,370211.75
+V0138,Customer Support,Technology,0,907546.57
+V0139,Facilities,Retail Banking,0,118057.79
+V0140,Cloud & IT,Operations,1,720636.35
+V0141,Customer Support,Retail Banking,0,4009793.45
+V0142,Customer Support,Enterprise Services,0,816510.81
+V0143,Professional Services,Enterprise Services,0,323245.28
+V0144,Customer Support,Retail Banking,0,279899.02
+V0145,Customer Support,Operations,0,311335.39
+V0146,Payments,Operations,1,369771.7
+V0147,Payments,Technology,0,322678.84
+V0148,Customer Support,Enterprise Services,0,1339681.67
+V0149,Customer Support,Enterprise Services,0,72654.45
+V0150,Cloud & IT,Enterprise Services,0,1261989.57
+V0151,Professional Services,Operations,0,322012.24
+V0152,Professional Services,Operations,1,740175.47
+V0153,Cloud & IT,Enterprise Services,1,141536.55
+V0154,Customer Support,Retail Banking,0,2108514.38
+V0155,Cloud & IT,Retail Banking,1,1924541.77
+V0156,Facilities,Operations,0,1405002.41
+V0157,Payments,Operations,1,92389.6
+V0158,Facilities,Retail Banking,0,1217162.85
+V0159,Facilities,Enterprise Services,0,763249.76
+V0160,Facilities,Operations,0,83633.68
+V0161,Cloud & IT,Enterprise Services,0,476047.48
+V0162,Professional Services,Technology,1,730137.34
+V0163,Cloud & IT,Operations,0,901380.54
+V0164,Cloud & IT,Enterprise Services,0,594209.66
+V0165,Customer Support,Enterprise Services,0,673574.95
+V0166,Payments,Enterprise Services,1,2473074.15
+V0167,Professional Services,Operations,0,1883490.57
+V0168,Professional Services,Enterprise Services,1,20873.58
+V0169,Payments,Enterprise Services,0,344833.71
+V0170,Professional Services,Enterprise Services,0,407943.46
+V0171,Payments,Technology,0,71160.39
+V0172,Customer Support,Retail Banking,0,542314.5
+V0173,Payments,Enterprise Services,1,1931164.12
+V0174,Professional Services,Enterprise Services,0,147971.56
+V0175,Cloud & IT,Technology,1,707887.9
+V0176,Cloud & IT,Enterprise Services,0,178544.68
+V0177,Customer Support,Technology,1,233490.52
+V0178,Professional Services,Operations,0,2483384.73
+V0179,Professional Services,Retail Banking,0,269193.68
+V0180,Facilities,Operations,0,812957.2
+V0181,Professional Services,Retail Banking,0,62421.19
+V0182,Professional Services,Technology,0,3792550.54
+V0183,Customer Support,Retail Banking,0,948766.21
+V0184,Payments,Retail Banking,0,400012.14
+V0185,Facilities,Retail Banking,0,920894.87
+V0186,Facilities,Operations,0,103693.91
+V0187,Payments,Operations,0,1795481.55
+V0188,Cloud & IT,Operations,1,342359.54
+V0189,Facilities,Operations,0,390632.9
+V0190,Payments,Retail Banking,1,284696.46
+V0191,Professional Services,Operations,0,258146.74
+V0192,Cloud & IT,Operations,1,1049828.81
+V0193,Cloud & IT,Operations,0,647903.82
+V0194,Professional Services,Technology,0,1001413.4
+V0195,Cloud & IT,Retail Banking,1,484235.11
+V0196,Cloud & IT,Enterprise Services,1,859855.64
+V0197,Customer Support,Operations,0,308434.99
+V0198,Professional Services,Enterprise Services,0,5681381.74
+V0199,Cloud & IT,Retail Banking,1,87140.46
+V0200,Payments,Technology,0,1957210.99
+V0201,Facilities,Operations,0,2201607.2
+V0202,Professional Services,Technology,0,191496.6
+V0203,Customer Support,Technology,0,5678518.74
+V0204,Cloud & IT,Operations,1,1461595.65
+V0205,Cloud & IT,Operations,0,1422964.47
+V0206,Cloud & IT,Enterprise Services,1,504248.46
+V0207,Cloud & IT,Technology,1,385020.26
+V0208,Facilities,Enterprise Services,0,388345.35
+V0209,Cloud & IT,Technology,0,751317.53
+V0210,Customer Support,Technology,0,2283694.09
+V0211,Facilities,Retail Banking,1,596864.64
+V0212,Customer Support,Enterprise Services,0,179406.96
+V0213,Cloud & IT,Retail Banking,1,1210894.34
+V0214,Professional Services,Technology,1,1346832.13
+V0215,Facilities,Technology,0,1004625.59
+V0216,Facilities,Operations,0,1110197.85
+V0217,Cloud & IT,Operations,1,362935.01
+V0218,Cloud & IT,Enterprise Services,0,175977.59
+V0219,Professional Services,Operations,0,188148.58
+V0220,Payments,Technology,1,80901.73
+V0221,Payments,Enterprise Services,1,634532.3
+V0222,Customer Support,Technology,0,446058.92
+V0223,Facilities,Technology,0,301345.74
+V0224,Professional Services,Operations,1,18935.98
+V0225,Payments,Operations,0,123989.33
+V0226,Professional Services,Retail Banking,0,1677683.81
+V0227,Cloud & IT,Enterprise Services,0,235369.38
+V0228,Customer Support,Enterprise Services,0,726977.53
+V0229,Customer Support,Operations,0,105899.52
+V0230,Cloud & IT,Enterprise Services,1,2379916.67
+V0231,Cloud & IT,Retail Banking,0,417303.72
+V0232,Payments,Technology,0,672693.07
+V0233,Professional Services,Enterprise Services,0,6314491.39
+V0234,Customer Support,Technology,0,2592372.69
+V0235,Professional Services,Retail Banking,0,348982.77
+V0236,Professional Services,Enterprise Services,0,254602.25
+V0237,Customer Support,Technology,0,341772.46
+V0238,Facilities,Operations,0,856738.55
+V0239,Cloud & IT,Operations,0,435501.47
+V0240,Cloud & IT,Enterprise Services,0,316548.4
+V0241,Professional Services,Technology,0,2455643.43
+V0242,Facilities,Retail Banking,0,431218.03
+V0243,Cloud & IT,Operations,1,6135167.89
+V0244,Customer Support,Technology,0,540265.96
+V0245,Customer Support,Retail Banking,0,3484552.66
+V0246,Professional Services,Enterprise Services,0,724365.49
+V0247,Customer Support,Retail Banking,0,1410220.5
+V0248,Payments,Technology,0,220340.17
+V0249,Payments,Technology,1,191159.77
+V0250,Payments,Operations,1,810718.81
+V0251,Facilities,Retail Banking,0,1450485.04
+V0252,Professional Services,Retail Banking,0,511080.38
+V0253,Customer Support,Technology,0,118772.76
+V0254,Cloud & IT,Retail Banking,0,109503.94
+V0255,Cloud & IT,Operations,1,101737.37
+V0256,Facilities,Retail Banking,0,69955.57
+V0257,Professional Services,Enterprise Services,0,551520.28
+V0258,Cloud & IT,Retail Banking,1,1685458.71
+V0259,Cloud & IT,Technology,0,481779.89
+V0260,Customer Support,Enterprise Services,0,40682.11
+V0261,Cloud & IT,Technology,1,396393.82
+V0262,Professional Services,Enterprise Services,0,408775.39
+V0263,Payments,Technology,0,4904180.81
+V0264,Cloud & IT,Retail Banking,0,98434.66
+V0265,Professional Services,Technology,1,318142.49
+V0266,Cloud & IT,Technology,0,3192892.96
+V0267,Payments,Retail Banking,0,802090.06
+V0268,Cloud & IT,Retail Banking,0,908585.6
+V0269,Cloud & IT,Technology,0,554622.44
+V0270,Cloud & IT,Enterprise Services,1,702877.49
+V0271,Cloud & IT,Operations,0,1150112.69
+V0272,Cloud & IT,Operations,1,200699.7
+V0273,Cloud & IT,Operations,1,1284479.89
+V0274,Customer Support,Operations,0,107979.5
+V0275,Facilities,Technology,0,701660.38
+V0276,Payments,Operations,1,595177.56
+V0277,Payments,Technology,1,248221.71
+V0278,Customer Support,Technology,0,476892.41
+V0279,Professional Services,Operations,0,246521.83
+V0280,Professional Services,Retail Banking,1,150411.26
+V0281,Cloud & IT,Enterprise Services,0,331380.91
+V0282,Cloud & IT,Operations,1,145163.0
+V0283,Cloud & IT,Operations,0,697374.06
+V0284,Cloud & IT,Enterprise Services,1,137985.79
+V0285,Customer Support,Retail Banking,1,1070005.91
+V0286,Payments,Enterprise Services,0,133302.07
+V0287,Cloud & IT,Enterprise Services,1,262255.79
+V0288,Payments,Enterprise Services,0,245962.96
+V0289,Customer Support,Enterprise Services,0,2100448.4
+V0290,Cloud & IT,Operations,1,703145.37
+V0291,Professional Services,Operations,0,387353.43
+V0292,Cloud & IT,Operations,0,846268.01
+V0293,Professional Services,Technology,0,48150.58
+V0294,Cloud & IT,Retail Banking,0,466285.34
+V0295,Professional Services,Retail Banking,0,4400662.24
+V0296,Professional Services,Enterprise Services,0,565565.37
+V0297,Professional Services,Technology,0,526867.56
+V0298,Professional Services,Operations,0,893535.39
+V0299,Facilities,Technology,0,1309512.87
+V0300,Customer Support,Enterprise Services,0,54327.54
+V0301,Facilities,Operations,0,76836.95
+V0302,Cloud & IT,Technology,0,616196.03
+V0303,Customer Support,Retail Banking,1,222712.23
+V0304,Customer Support,Enterprise Services,0,2070349.08
+V0305,Professional Services,Enterprise Services,0,345693.62
+V0306,Customer Support,Technology,0,58221.86
+V0307,Payments,Operations,1,121198.47
+V0308,Customer Support,Technology,0,23750.44
+V0309,Payments,Operations,1,377929.11
+V0310,Cloud & IT,Retail Banking,1,397431.34
+V0311,Customer Support,Operations,0,306536.16
+V0312,Payments,Technology,0,1602005.67
+V0313,Cloud & IT,Retail Banking,1,1827339.83
+V0314,Payments,Technology,1,405376.98
+V0315,Payments,Technology,0,46715.76
+V0316,Payments,Technology,1,964157.3
+V0317,Payments,Technology,1,900671.84
+V0318,Facilities,Operations,0,687165.69
+V0319,Payments,Enterprise Services,1,1439242.84
+V0320,Professional Services,Enterprise Services,0,135766.14
+V0321,Professional Services,Technology,0,4455415.7
+V0322,Customer Support,Technology,0,170182.98
+V0323,Payments,Operations,0,1114755.01
+V0324,Customer Support,Retail Banking,0,76413.72
+V0325,Professional Services,Retail Banking,0,175730.85
+V0326,Facilities,Enterprise Services,0,2592168.94
+V0327,Professional Services,Operations,0,366960.76
+V0328,Customer Support,Technology,0,1231711.06
+V0329,Customer Support,Technology,1,634537.03
+V0330,Payments,Technology,0,435628.91
+V0331,Facilities,Technology,0,2191803.67
+V0332,Cloud & IT,Enterprise Services,1,376877.43
+V0333,Facilities,Operations,0,68953.53
+V0334,Professional Services,Enterprise Services,0,202083.43
+V0335,Cloud & IT,Retail Banking,1,896551.4
+V0336,Customer Support,Retail Banking,0,755443.31
+V0337,Cloud & IT,Operations,1,87224.1
+V0338,Facilities,Enterprise Services,1,220405.26
+V0339,Cloud & IT,Technology,0,257843.09
+V0340,Professional Services,Technology,0,327087.65
+V0341,Cloud & IT,Operations,0,107634.34
+V0342,Professional Services,Operations,0,244945.69
+V0343,Professional Services,Retail Banking,0,219372.94
+V0344,Customer Support,Retail Banking,0,1142451.08
+V0345,Facilities,Retail Banking,0,1190677.99
+V0346,Facilities,Operations,1,416486.15
+V0347,Professional Services,Operations,0,317666.14
+V0348,Payments,Enterprise Services,1,570299.39
+V0349,Customer Support,Technology,0,199140.8
+V0350,Cloud & IT,Retail Banking,1,138480.49
+V0351,Customer Support,Retail Banking,0,173816.72
+V0352,Cloud & IT,Enterprise Services,0,243216.07
+V0353,Customer Support,Retail Banking,1,135968.54
+V0354,Customer Support,Operations,1,584355.91
+V0355,Customer Support,Operations,0,1091089.44
+V0356,Customer Support,Operations,0,85322.36
+V0357,Facilities,Operations,0,502646.08
+V0358,Facilities,Technology,1,383874.37
+V0359,Customer Support,Retail Banking,0,711876.38
+V0360,Customer Support,Technology,0,482032.76
+V0361,Professional Services,Retail Banking,0,98818.57
+V0362,Cloud & IT,Enterprise Services,1,121950.65
+V0363,Cloud & IT,Enterprise Services,1,505026.37
+V0364,Cloud & IT,Technology,1,1516110.92
+V0365,Facilities,Enterprise Services,0,42804.3
+V0366,Payments,Technology,1,715186.94
+V0367,Facilities,Operations,1,1809541.77
+V0368,Facilities,Technology,0,413193.6
+V0369,Payments,Technology,0,895576.34
+V0370,Professional Services,Technology,0,225623.74
+V0371,Facilities,Technology,0,428779.11
+V0372,Payments,Enterprise Services,0,82206.95
+V0373,Payments,Technology,1,37094.44
+V0374,Payments,Operations,0,1379238.9
+V0375,Cloud & IT,Retail Banking,1,165463.45
+V0376,Cloud & IT,Enterprise Services,1,296238.27
+V0377,Professional Services,Enterprise Services,0,106394.96
+V0378,Customer Support,Technology,0,103676.77
+V0379,Payments,Enterprise Services,1,403841.81
+V0380,Facilities,Retail Banking,0,219139.78
+V0381,Customer Support,Technology,0,741009.04
+V0382,Professional Services,Operations,0,804352.0
+V0383,Facilities,Enterprise Services,1,695881.46
+V0384,Customer Support,Operations,0,635686.55
+V0385,Payments,Technology,0,2773290.35
+V0386,Professional Services,Enterprise Services,0,151092.4
+V0387,Facilities,Enterprise Services,0,460271.42
+V0388,Professional Services,Enterprise Services,0,1699694.02
+V0389,Cloud & IT,Enterprise Services,0,1964982.29
+V0390,Professional Services,Enterprise Services,0,102340.42
+V0391,Customer Support,Operations,0,346767.23
+V0392,Cloud & IT,Technology,1,2178034.03
+V0393,Customer Support,Retail Banking,0,855025.88
+V0394,Facilities,Technology,0,606093.37
+V0395,Cloud & IT,Operations,1,384826.11
+V0396,Customer Support,Retail Banking,1,320558.15
+V0397,Professional Services,Enterprise Services,0,671346.7
+V0398,Payments,Operations,0,370418.4
+V0399,Customer Support,Operations,0,466570.08
+V0400,Customer Support,Retail Banking,0,533096.95
+V0401,Payments,Technology,0,231913.87
+V0402,Professional Services,Retail Banking,0,877947.71
+V0403,Facilities,Retail Banking,0,12063188.65
+V0404,Cloud & IT,Retail Banking,0,69238.66
+V0405,Professional Services,Operations,1,698306.77
+V0406,Professional Services,Enterprise Services,0,211883.29
+V0407,Payments,Operations,0,922776.96
+V0408,Professional Services,Retail Banking,0,514635.02
+V0409,Cloud & IT,Operations,0,1130352.68
+V0410,Professional Services,Technology,0,1781662.07
+V0411,Facilities,Retail Banking,0,604201.62
+V0412,Facilities,Technology,1,1698502.46
+V0413,Cloud & IT,Enterprise Services,1,37096.29
+V0414,Professional Services,Retail Banking,1,2812255.89
+V0415,Cloud & IT,Operations,1,738641.8
+V0416,Cloud & IT,Operations,1,1600181.62
+V0417,Cloud & IT,Retail Banking,0,127789.12
+V0418,Facilities,Operations,0,196055.51
+V0419,Cloud & IT,Operations,0,574084.64
+V0420,Professional Services,Operations,0,479864.15
+V0421,Facilities,Operations,0,667553.92
+V0422,Cloud & IT,Enterprise Services,1,1611968.53
+V0423,Cloud & IT,Technology,1,70140.64
+V0424,Cloud & IT,Enterprise Services,1,1427165.66
+V0425,Customer Support,Operations,0,493417.08
+V0426,Professional Services,Retail Banking,0,390756.53
+V0427,Cloud & IT,Technology,0,96932.8
+V0428,Professional Services,Operations,1,850307.68
+V0429,Cloud & IT,Enterprise Services,1,34354.26
+V0430,Professional Services,Operations,0,997725.45
+V0431,Professional Services,Technology,0,94720.3
+V0432,Facilities,Retail Banking,0,518556.21
+V0433,Facilities,Technology,0,428872.21
+V0434,Professional Services,Operations,0,1770003.29
+V0435,Cloud & IT,Operations,1,401707.43
+V0436,Cloud & IT,Retail Banking,0,227851.09
+V0437,Cloud & IT,Retail Banking,1,280053.81
+V0438,Customer Support,Retail Banking,0,1983098.43
+V0439,Facilities,Enterprise Services,1,881981.77
+V0440,Customer Support,Technology,0,319913.85
+V0441,Professional Services,Operations,0,376965.5
+V0442,Cloud & IT,Technology,1,87212.7
+V0443,Facilities,Technology,0,749619.95
+V0444,Cloud & IT,Technology,0,70558.87
+V0445,Payments,Retail Banking,0,1117915.24
+V0446,Facilities,Enterprise Services,0,563252.76
+V0447,Professional Services,Enterprise Services,0,6754010.13
+V0448,Customer Support,Retail Banking,1,145779.56
+V0449,Cloud & IT,Enterprise Services,1,436730.55
+V0450,Customer Support,Technology,0,3534620.41
+V0451,Cloud & IT,Enterprise Services,1,1813063.66
+V0452,Professional Services,Enterprise Services,0,227331.99
+V0453,Facilities,Technology,0,625536.01
+V0454,Cloud & IT,Operations,0,490018.93
+V0455,Cloud & IT,Enterprise Services,1,666737.34
+V0456,Cloud & IT,Operations,1,226715.57
+V0457,Professional Services,Enterprise Services,0,443187.21
+V0458,Customer Support,Enterprise Services,0,84300.44
+V0459,Facilities,Operations,0,567295.61
+V0460,Customer Support,Technology,0,802127.41
+V0461,Customer Support,Operations,0,380727.3
+V0462,Cloud & IT,Technology,0,82738.81
+V0463,Professional Services,Operations,0,1450450.93
+V0464,Payments,Retail Banking,0,730129.75
+V0465,Customer Support,Operations,1,220000.12
+V0466,Facilities,Technology,0,359094.01
+V0467,Customer Support,Operations,1,93832.23
+V0468,Professional Services,Retail Banking,0,158268.6
+V0469,Cloud & IT,Technology,1,270602.85
+V0470,Customer Support,Technology,0,1888442.35
+V0471,Payments,Enterprise Services,0,241964.49
+V0472,Customer Support,Technology,0,988787.8
+V0473,Cloud & IT,Operations,0,270452.61
+V0474,Cloud & IT,Technology,1,642256.04
+V0475,Payments,Technology,0,418513.72
+V0476,Payments,Operations,1,1277431.86
+V0477,Payments,Retail Banking,0,271497.31
+V0478,Customer Support,Technology,0,86700.85
+V0479,Customer Support,Technology,0,106922.13
+V0480,Payments,Technology,0,272374.91
+V0481,Payments,Retail Banking,1,123751.9
+V0482,Cloud & IT,Enterprise Services,1,767760.58
+V0483,Customer Support,Technology,0,292920.06
+V0484,Payments,Operations,0,6662912.14
+V0485,Cloud & IT,Operations,0,72295.27
+V0486,Payments,Operations,1,611699.54
+V0487,Customer Support,Technology,0,141386.38
+V0488,Cloud & IT,Technology,0,284150.28
+V0489,Customer Support,Retail Banking,0,571238.12
+V0490,Customer Support,Operations,0,37876.7
+V0491,Facilities,Operations,0,634446.81
+V0492,Customer Support,Operations,0,3965720.88
+V0493,Facilities,Enterprise Services,0,296919.96
+V0494,Payments,Retail Banking,0,650690.02
+V0495,Facilities,Operations,1,1509688.45
+V0496,Customer Support,Technology,0,408256.59
+V0497,Customer Support,Enterprise Services,0,258059.07
+V0498,Customer Support,Enterprise Services,0,40002.21
+V0499,Payments,Technology,1,989633.34
+V0500,Customer Support,Enterprise Services,0,431712.33
