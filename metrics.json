@@ -1,0 +1,19 @@
+{
+  "vendors": 500,
+  "vendor_months": 6000,
+  "duplicates_removed": 30,
+  "unknown_rows_flagged": 60,
+  "latest_month": "2025-12-01",
+  "high_risk": 54,
+  "high_risk_pct": 10.8,
+  "overdue": 80,
+  "unknown_latest": 3,
+  "emerging": 138,
+  "review_queue": 156,
+  "top_category": "Cloud & IT",
+  "top_category_pct": 28.79,
+  "top10_spend_pct": 16.4,
+  "first_high_risk_pct": 5.0,
+  "cloud_q1_pct": 11.36,
+  "cloud_q4_pct": 24.24
+}

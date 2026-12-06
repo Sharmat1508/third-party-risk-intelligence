@@ -1,0 +1,501 @@
+vendor_id,month,control_failures,severe_incidents,sla_breaches,assessment_status,category,business_owner,critical,annual_spend,risk_score,score_change,risk_tier,review_flag
+V0001,2025-12-01,0,0,1,Current,Facilities,Enterprise Services,0,26452.89,0,0.0,Low,0
+V0002,2025-12-01,1,0,1,Current,Customer Support,Technology,1,107386.5,10,0.0,Low,0
+V0003,2025-12-01,0,0,1,Current,Professional Services,Operations,1,66723.96,10,0.0,Low,0
+V0004,2025-12-01,0,0,0,Current,Facilities,Operations,0,41160.64,0,-25.0,Low,0
+V0005,2025-12-01,1,0,2,Overdue,Cloud & IT,Enterprise Services,1,131282.28,55,25.0,High,1
+V0006,2025-12-01,2,0,2,Current,Professional Services,Technology,0,2100007.02,40,40.0,Medium,1
+V0007,2025-12-01,0,0,1,Current,Facilities,Operations,0,465617.71,0,-45.0,Low,0
+V0008,2025-12-01,1,0,3,Current,Facilities,Technology,0,2022045.41,20,20.0,Low,1
+V0009,2025-12-01,0,0,1,Current,Cloud & IT,Enterprise Services,0,768411.62,0,-20.0,Low,0
+V0010,2025-12-01,1,1,0,Current,Customer Support,Retail Banking,0,1156391.23,25,25.0,Medium,1
+V0011,2025-12-01,0,1,3,Current,Payments,Operations,0,181500.43,45,-5.0,Medium,0
+V0012,2025-12-01,1,0,1,Current,Professional Services,Operations,0,870084.88,0,0.0,Low,0
+V0013,2025-12-01,0,0,0,Current,Customer Support,Technology,0,1089888.18,0,-25.0,Low,0
+V0014,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,259286.26,0,0.0,Low,0
+V0015,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,0,904822.8,20,20.0,Low,1
+V0016,2025-12-01,2,0,1,Overdue,Cloud & IT,Operations,0,911463.23,45,25.0,Medium,1
+V0017,2025-12-01,0,0,0,Current,Customer Support,Operations,0,267130.38,0,-25.0,Low,0
+V0018,2025-12-01,0,0,4,Current,Cloud & IT,Retail Banking,1,142195.01,30,20.0,Medium,1
+V0019,2025-12-01,3,0,2,Current,Professional Services,Retail Banking,0,132914.17,40,-5.0,Medium,0
+V0020,2025-12-01,0,2,0,Current,Customer Support,Operations,0,537753.79,25,-40.0,Medium,0
+V0021,2025-12-01,1,0,1,Current,Facilities,Operations,1,700612.94,10,-45.0,Low,0
+V0022,2025-12-01,0,0,0,Current,Payments,Retail Banking,0,204479.21,0,0.0,Low,0
+V0023,2025-12-01,0,1,0,Current,Professional Services,Retail Banking,0,503452.11,25,0.0,Medium,0
+V0024,2025-12-01,1,0,3,Current,Professional Services,Retail Banking,0,915834.31,20,0.0,Low,0
+V0025,2025-12-01,0,1,0,Current,Facilities,Technology,0,965121.99,25,5.0,Medium,0
+V0026,2025-12-01,2,0,0,Current,Cloud & IT,Operations,0,2695429.54,20,-5.0,Low,0
+V0027,2025-12-01,2,0,0,Current,Customer Support,Retail Banking,1,1992058.16,30,20.0,Medium,1
+V0028,2025-12-01,1,0,2,Current,Cloud & IT,Enterprise Services,1,162523.75,30,-5.0,Medium,0
+V0029,2025-12-01,0,0,0,Current,Cloud & IT,Retail Banking,1,3115639.02,10,-20.0,Low,0
+V0030,2025-12-01,0,0,0,Current,Facilities,Operations,0,272645.0,0,-25.0,Low,0
+V0031,2025-12-01,1,0,0,Overdue,Facilities,Retail Banking,0,1543186.66,25,-20.0,Medium,0
+V0032,2025-12-01,0,1,2,Overdue,Professional Services,Technology,0,526910.13,70,70.0,High,1
+V0033,2025-12-01,0,1,1,Current,Payments,Technology,0,310716.34,25,25.0,Medium,1
+V0034,2025-12-01,1,0,0,Current,Payments,Retail Banking,1,66938.76,10,-25.0,Low,0
+V0035,2025-12-01,1,1,3,Current,Customer Support,Enterprise Services,0,404852.89,45,45.0,Medium,1
+V0036,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,0,87963.61,20,20.0,Low,1
+V0037,2025-12-01,2,0,2,Overdue,Cloud & IT,Retail Banking,1,1416966.9,75,-5.0,High,1
+V0038,2025-12-01,1,0,0,Current,Customer Support,Technology,0,2593378.24,0,0.0,Low,0
+V0039,2025-12-01,3,2,0,Current,Cloud & IT,Enterprise Services,0,203495.24,45,0.0,Medium,0
+V0040,2025-12-01,1,0,1,Current,Facilities,Operations,0,681579.25,0,0.0,Low,0
+V0041,2025-12-01,1,0,0,Current,Customer Support,Operations,1,220151.08,10,-25.0,Low,0
+V0042,2025-12-01,2,1,0,Current,Professional Services,Enterprise Services,0,244915.08,45,25.0,Medium,1
+V0043,2025-12-01,1,0,0,Current,Facilities,Retail Banking,0,1146178.79,0,-20.0,Low,0
+V0044,2025-12-01,0,0,0,Current,Payments,Retail Banking,1,468648.32,10,-25.0,Low,0
+V0045,2025-12-01,0,0,3,Current,Professional Services,Operations,0,3313822.27,20,0.0,Low,0
+V0046,2025-12-01,0,0,0,Overdue,Professional Services,Enterprise Services,0,287662.81,25,-15.0,Medium,0
+V0047,2025-12-01,0,0,1,Current,Payments,Operations,0,1467792.26,0,-20.0,Low,0
+V0048,2025-12-01,1,0,1,Current,Payments,Retail Banking,0,544244.98,0,-20.0,Low,0
+V0049,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,0,1173329.29,0,0.0,Low,0
+V0050,2025-12-01,0,0,3,Current,Cloud & IT,Retail Banking,0,298978.39,20,-20.0,Low,0
+V0051,2025-12-01,0,0,0,Current,Cloud & IT,Technology,0,463001.36,0,-65.0,Low,0
+V0052,2025-12-01,1,0,2,Current,Cloud & IT,Operations,0,430607.05,20,20.0,Low,1
+V0053,2025-12-01,1,0,2,Current,Facilities,Operations,0,194918.57,20,20.0,Low,1
+V0054,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,1,1012861.13,10,-25.0,Low,0
+V0055,2025-12-01,0,0,0,Current,Facilities,Retail Banking,0,999763.38,0,0.0,Low,0
+V0056,2025-12-01,1,0,4,Current,Facilities,Operations,0,939318.76,20,-5.0,Low,0
+V0057,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,2651569.32,0,-20.0,Low,0
+V0058,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,2407933.05,0,0.0,Low,0
+V0059,2025-12-01,1,0,3,Current,Cloud & IT,Operations,1,323696.25,30,20.0,Medium,1
+V0060,2025-12-01,0,0,2,Overdue,Cloud & IT,Operations,0,737010.6,45,0.0,Medium,0
+V0061,2025-12-01,0,0,2,Current,Facilities,Enterprise Services,0,246234.41,20,-5.0,Low,0
+V0062,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,501666.51,0,0.0,Low,0
+V0063,2025-12-01,0,0,1,Overdue,Customer Support,Technology,0,252780.2,25,25.0,Medium,1
+V0064,2025-12-01,0,0,2,Current,Facilities,Retail Banking,0,2905387.53,20,-45.0,Low,0
+V0065,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,729465.95,0,0.0,Low,0
+V0066,2025-12-01,0,1,3,Current,Customer Support,Retail Banking,0,384680.33,45,45.0,Medium,1
+V0067,2025-12-01,0,0,1,Current,Customer Support,Retail Banking,0,1817514.43,0,0.0,Low,0
+V0068,2025-12-01,0,0,0,Current,Payments,Enterprise Services,0,44905.84,0,0.0,Low,0
+V0069,2025-12-01,2,0,2,Current,Cloud & IT,Operations,0,53342.42,40,20.0,Medium,1
+V0070,2025-12-01,0,1,1,Current,Customer Support,Operations,0,1173407.56,25,0.0,Medium,0
+V0071,2025-12-01,0,0,1,Current,Cloud & IT,Technology,0,522570.56,0,-25.0,Low,0
+V0072,2025-12-01,2,1,0,Current,Payments,Retail Banking,1,644023.78,55,45.0,High,1
+V0073,2025-12-01,0,0,0,Current,Professional Services,Operations,0,113659.71,0,0.0,Low,0
+V0074,2025-12-01,1,0,0,Current,Cloud & IT,Operations,1,476604.8,10,0.0,Low,0
+V0075,2025-12-01,0,0,0,Current,Cloud & IT,Retail Banking,1,4429779.43,10,-45.0,Low,0
+V0076,2025-12-01,1,0,2,Current,Payments,Operations,1,1210591.43,30,-20.0,Medium,0
+V0077,2025-12-01,0,0,0,Current,Payments,Operations,1,589292.06,10,-25.0,Low,0
+V0078,2025-12-01,1,0,1,Current,Facilities,Operations,0,301655.43,0,0.0,Low,0
+V0079,2025-12-01,0,0,2,Current,Customer Support,Operations,1,316782.24,30,-5.0,Medium,0
+V0080,2025-12-01,1,0,1,Current,Facilities,Technology,0,46999.03,0,0.0,Low,0
+V0081,2025-12-01,0,0,2,Overdue,Facilities,Enterprise Services,0,649140.5,45,45.0,Medium,1
+V0082,2025-12-01,0,0,1,Current,Payments,Technology,1,1239267.97,10,-20.0,Low,0
+V0083,2025-12-01,0,0,0,Current,Professional Services,Operations,0,86406.55,0,0.0,Low,0
+V0084,2025-12-01,0,0,2,Overdue,Cloud & IT,Retail Banking,0,236201.71,45,20.0,Medium,1
+V0085,2025-12-01,2,0,3,Current,Cloud & IT,Technology,1,136870.28,50,-10.0,High,1
+V0086,2025-12-01,0,1,2,Overdue,Cloud & IT,Retail Banking,1,169077.71,80,50.0,High,1
+V0087,2025-12-01,0,0,2,Current,Facilities,Retail Banking,0,518569.73,20,-25.0,Low,0
+V0088,2025-12-01,0,0,1,Current,Customer Support,Retail Banking,0,49372.93,0,-20.0,Low,0
+V0089,2025-12-01,1,0,1,Current,Cloud & IT,Operations,0,960969.05,0,-25.0,Low,0
+V0090,2025-12-01,0,0,0,Current,Customer Support,Technology,0,1120449.58,0,0.0,Low,0
+V0091,2025-12-01,0,0,0,Current,Cloud & IT,Enterprise Services,1,370936.87,10,-20.0,Low,0
+V0092,2025-12-01,1,1,0,Current,Facilities,Operations,0,31927.43,25,0.0,Medium,0
+V0093,2025-12-01,0,0,1,Current,Customer Support,Enterprise Services,0,163397.23,0,-40.0,Low,0
+V0094,2025-12-01,0,0,0,Current,Payments,Technology,1,1897773.9,10,-20.0,Low,0
+V0095,2025-12-01,1,0,1,Current,Payments,Technology,0,23022.02,0,0.0,Low,0
+V0096,2025-12-01,0,0,0,Current,Customer Support,Enterprise Services,0,333608.77,0,-20.0,Low,0
+V0097,2025-12-01,0,0,0,Overdue,Payments,Enterprise Services,1,133519.01,35,25.0,Medium,1
+V0098,2025-12-01,0,1,2,Current,Cloud & IT,Enterprise Services,1,1184732.22,55,25.0,High,1
+V0099,2025-12-01,1,0,3,Current,Cloud & IT,Enterprise Services,1,232669.59,30,20.0,Medium,1
+V0100,2025-12-01,2,0,0,Current,Professional Services,Technology,0,762493.62,20,-25.0,Low,0
+V0101,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,910734.29,0,0.0,Low,0
+V0102,2025-12-01,0,0,0,Current,Facilities,Retail Banking,0,3685248.16,0,0.0,Low,0
+V0103,2025-12-01,1,0,1,Overdue,Payments,Technology,1,391117.72,35,25.0,Medium,1
+V0104,2025-12-01,0,3,3,Current,Professional Services,Technology,0,739440.28,45,20.0,Medium,1
+V0105,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,1,95457.75,10,0.0,Low,0
+V0106,2025-12-01,0,0,1,Current,Facilities,Operations,0,1811118.05,0,-45.0,Low,0
+V0107,2025-12-01,0,1,2,Current,Customer Support,Enterprise Services,1,211809.01,55,45.0,High,1
+V0108,2025-12-01,0,0,0,Current,Payments,Technology,0,263859.07,0,0.0,Low,0
+V0109,2025-12-01,0,0,4,Current,Cloud & IT,Operations,1,477121.96,30,-25.0,Medium,0
+V0110,2025-12-01,0,0,1,Overdue,Professional Services,Operations,0,87625.49,25,25.0,Medium,1
+V0111,2025-12-01,2,0,2,Overdue,Customer Support,Operations,0,628849.37,65,45.0,High,1
+V0112,2025-12-01,0,0,5,Current,Cloud & IT,Retail Banking,1,1417227.28,30,0.0,Medium,0
+V0113,2025-12-01,1,0,1,Current,Payments,Enterprise Services,1,674837.5,10,-20.0,Low,0
+V0114,2025-12-01,0,0,0,Current,Customer Support,Enterprise Services,1,85153.66,10,-20.0,Low,0
+V0115,2025-12-01,1,0,0,Current,Cloud & IT,Retail Banking,0,426688.61,0,-45.0,Low,0
+V0116,2025-12-01,2,1,1,Current,Professional Services,Technology,0,1105968.29,45,0.0,Medium,0
+V0117,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,0,61958.02,0,0.0,Low,0
+V0118,2025-12-01,2,0,0,Overdue,Facilities,Retail Banking,0,149905.05,45,25.0,Medium,1
+V0119,2025-12-01,1,0,0,Current,Customer Support,Retail Banking,0,1282341.12,0,-50.0,Low,0
+V0120,2025-12-01,1,0,1,Current,Customer Support,Retail Banking,0,658095.26,0,-25.0,Low,0
+V0121,2025-12-01,0,1,2,Overdue,Customer Support,Enterprise Services,0,769248.04,70,70.0,High,1
+V0122,2025-12-01,1,0,2,Overdue,Customer Support,Enterprise Services,0,3780792.83,45,0.0,Medium,0
+V0123,2025-12-01,3,0,0,Current,Cloud & IT,Retail Banking,1,818646.84,30,20.0,Medium,1
+V0124,2025-12-01,0,0,0,Current,Payments,Retail Banking,0,1008199.69,0,-40.0,Low,0
+V0125,2025-12-01,1,0,1,Overdue,Cloud & IT,Retail Banking,1,9643745.03,35,25.0,Medium,1
+V0126,2025-12-01,1,0,2,Current,Customer Support,Operations,0,386472.11,20,0.0,Low,0
+V0127,2025-12-01,0,0,0,Current,Payments,Operations,1,203277.83,10,0.0,Low,0
+V0128,2025-12-01,1,1,2,Current,Cloud & IT,Retail Banking,0,782755.79,45,5.0,Medium,0
+V0129,2025-12-01,2,1,1,Overdue,Cloud & IT,Technology,1,792454.31,80,-20.0,High,1
+V0130,2025-12-01,0,0,1,Overdue,Customer Support,Operations,0,273925.94,25,-20.0,Medium,0
+V0131,2025-12-01,2,1,2,Current,Cloud & IT,Retail Banking,1,157056.87,75,-5.0,High,1
+V0132,2025-12-01,2,1,1,Current,Professional Services,Enterprise Services,0,6204769.72,45,45.0,Medium,1
+V0133,2025-12-01,1,1,0,Overdue,Customer Support,Retail Banking,0,700484.71,50,50.0,High,1
+V0134,2025-12-01,0,0,0,Unknown,Payments,Operations,0,218487.94,25,25.0,Medium,1
+V0135,2025-12-01,0,0,2,Current,Customer Support,Operations,0,1339120.12,20,-5.0,Low,0
+V0136,2025-12-01,2,1,3,Current,Cloud & IT,Retail Banking,0,433627.15,65,65.0,High,1
+V0137,2025-12-01,1,0,2,Current,Professional Services,Retail Banking,0,370211.75,20,-70.0,Low,0
+V0138,2025-12-01,0,1,1,Current,Customer Support,Technology,0,907546.57,25,25.0,Medium,1
+V0139,2025-12-01,4,0,0,Current,Facilities,Retail Banking,0,118057.79,20,20.0,Low,1
+V0140,2025-12-01,3,0,0,Current,Cloud & IT,Operations,1,720636.35,30,-5.0,Medium,0
+V0141,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,4009793.45,0,0.0,Low,0
+V0142,2025-12-01,1,1,0,Current,Customer Support,Enterprise Services,0,816510.81,25,-20.0,Medium,0
+V0143,2025-12-01,1,0,0,Current,Professional Services,Enterprise Services,0,323245.28,0,0.0,Low,0
+V0144,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,279899.02,0,-45.0,Low,0
+V0145,2025-12-01,0,0,1,Current,Customer Support,Operations,0,311335.39,0,-20.0,Low,0
+V0146,2025-12-01,2,1,0,Current,Payments,Operations,1,369771.7,55,25.0,High,1
+V0147,2025-12-01,1,0,0,Current,Payments,Technology,0,322678.84,0,0.0,Low,0
+V0148,2025-12-01,0,0,0,Current,Customer Support,Enterprise Services,0,1339681.67,0,0.0,Low,0
+V0149,2025-12-01,1,0,0,Current,Customer Support,Enterprise Services,0,72654.45,0,-25.0,Low,0
+V0150,2025-12-01,0,1,4,Overdue,Cloud & IT,Enterprise Services,0,1261989.57,70,50.0,High,1
+V0151,2025-12-01,1,0,1,Current,Professional Services,Operations,0,322012.24,0,-20.0,Low,0
+V0152,2025-12-01,2,1,4,Current,Professional Services,Operations,1,740175.47,75,40.0,High,1
+V0153,2025-12-01,1,1,5,Overdue,Cloud & IT,Enterprise Services,1,141536.55,80,30.0,High,1
+V0154,2025-12-01,1,0,1,Overdue,Customer Support,Retail Banking,0,2108514.38,25,0.0,Medium,0
+V0155,2025-12-01,1,1,0,Current,Cloud & IT,Retail Banking,1,1924541.77,35,-20.0,Medium,1
+V0156,2025-12-01,0,0,3,Current,Facilities,Operations,0,1405002.41,20,-5.0,Low,0
+V0157,2025-12-01,0,1,0,Current,Payments,Operations,1,92389.6,35,25.0,Medium,1
+V0158,2025-12-01,0,0,1,Current,Facilities,Retail Banking,0,1217162.85,0,-65.0,Low,0
+V0159,2025-12-01,1,0,0,Current,Facilities,Enterprise Services,0,763249.76,0,0.0,Low,0
+V0160,2025-12-01,0,0,0,Current,Facilities,Operations,0,83633.68,0,0.0,Low,0
+V0161,2025-12-01,2,1,1,Overdue,Cloud & IT,Enterprise Services,0,476047.48,70,20.0,High,1
+V0162,2025-12-01,1,0,0,Overdue,Professional Services,Technology,1,730137.34,35,-15.0,Medium,0
+V0163,2025-12-01,1,0,3,Overdue,Cloud & IT,Operations,0,901380.54,45,45.0,Medium,1
+V0164,2025-12-01,0,2,1,Current,Cloud & IT,Enterprise Services,0,594209.66,25,5.0,Medium,0
+V0165,2025-12-01,2,0,6,Current,Customer Support,Enterprise Services,0,673574.95,40,20.0,Medium,1
+V0166,2025-12-01,0,0,0,Current,Payments,Enterprise Services,1,2473074.15,10,0.0,Low,0
+V0167,2025-12-01,0,0,1,Current,Professional Services,Operations,0,1883490.57,0,0.0,Low,0
+V0168,2025-12-01,2,0,0,Current,Professional Services,Enterprise Services,1,20873.58,30,20.0,Medium,1
+V0169,2025-12-01,0,0,0,Current,Payments,Enterprise Services,0,344833.71,0,0.0,Low,0
+V0170,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,407943.46,0,0.0,Low,0
+V0171,2025-12-01,0,0,0,Current,Payments,Technology,0,71160.39,0,0.0,Low,0
+V0172,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,542314.5,0,0.0,Low,0
+V0173,2025-12-01,0,0,1,Current,Payments,Enterprise Services,1,1931164.12,10,0.0,Low,0
+V0174,2025-12-01,0,0,1,Current,Professional Services,Enterprise Services,0,147971.56,0,0.0,Low,0
+V0175,2025-12-01,2,2,2,Current,Cloud & IT,Technology,1,707887.9,75,25.0,High,1
+V0176,2025-12-01,0,0,2,Current,Cloud & IT,Enterprise Services,0,178544.68,20,20.0,Low,1
+V0177,2025-12-01,0,0,1,Current,Customer Support,Technology,1,233490.52,10,0.0,Low,0
+V0178,2025-12-01,0,0,1,Current,Professional Services,Operations,0,2483384.73,0,-25.0,Low,0
+V0179,2025-12-01,1,0,2,Current,Professional Services,Retail Banking,0,269193.68,20,0.0,Low,0
+V0180,2025-12-01,4,0,0,Current,Facilities,Operations,0,812957.2,20,-20.0,Low,0
+V0181,2025-12-01,1,1,1,Current,Professional Services,Retail Banking,0,62421.19,25,25.0,Medium,1
+V0182,2025-12-01,0,0,2,Current,Professional Services,Technology,0,3792550.54,20,-25.0,Low,0
+V0183,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,948766.21,0,0.0,Low,0
+V0184,2025-12-01,0,0,2,Current,Payments,Retail Banking,0,400012.14,20,-5.0,Low,0
+V0185,2025-12-01,0,0,1,Overdue,Facilities,Retail Banking,0,920894.87,25,25.0,Medium,1
+V0186,2025-12-01,0,1,1,Current,Facilities,Operations,0,103693.91,25,5.0,Medium,0
+V0187,2025-12-01,1,0,0,Current,Payments,Operations,0,1795481.55,0,0.0,Low,0
+V0188,2025-12-01,5,1,1,Current,Cloud & IT,Operations,1,342359.54,55,45.0,High,1
+V0189,2025-12-01,0,0,0,Current,Facilities,Operations,0,390632.9,0,-20.0,Low,0
+V0190,2025-12-01,0,0,2,Current,Payments,Retail Banking,1,284696.46,30,-5.0,Medium,0
+V0191,2025-12-01,0,0,1,Current,Professional Services,Operations,0,258146.74,0,-20.0,Low,0
+V0192,2025-12-01,1,0,2,Overdue,Cloud & IT,Operations,1,1049828.81,55,0.0,High,1
+V0193,2025-12-01,1,0,1,Current,Cloud & IT,Operations,0,647903.82,0,0.0,Low,0
+V0194,2025-12-01,1,0,0,Current,Professional Services,Technology,0,1001413.4,0,0.0,Low,0
+V0195,2025-12-01,1,0,1,Overdue,Cloud & IT,Retail Banking,1,484235.11,35,0.0,Medium,0
+V0196,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,1,859855.64,30,-25.0,Medium,0
+V0197,2025-12-01,1,0,0,Current,Customer Support,Operations,0,308434.99,0,-25.0,Low,0
+V0198,2025-12-01,1,0,0,Current,Professional Services,Enterprise Services,0,5681381.74,0,0.0,Low,0
+V0199,2025-12-01,0,0,0,Current,Cloud & IT,Retail Banking,1,87140.46,10,0.0,Low,0
+V0200,2025-12-01,0,0,0,Current,Payments,Technology,0,1957210.99,0,0.0,Low,0
+V0201,2025-12-01,2,0,0,Overdue,Facilities,Operations,0,2201607.2,45,25.0,Medium,1
+V0202,2025-12-01,0,0,0,Current,Professional Services,Technology,0,191496.6,0,0.0,Low,0
+V0203,2025-12-01,0,0,0,Current,Customer Support,Technology,0,5678518.74,0,0.0,Low,0
+V0204,2025-12-01,1,1,1,Current,Cloud & IT,Operations,1,1461595.65,35,-20.0,Medium,1
+V0205,2025-12-01,0,0,0,Overdue,Cloud & IT,Operations,0,1422964.47,25,-20.0,Medium,0
+V0206,2025-12-01,2,0,2,Overdue,Cloud & IT,Enterprise Services,1,504248.46,75,45.0,High,1
+V0207,2025-12-01,0,0,2,Overdue,Cloud & IT,Technology,1,385020.26,55,45.0,High,1
+V0208,2025-12-01,2,0,1,Current,Facilities,Enterprise Services,0,388345.35,20,-5.0,Low,0
+V0209,2025-12-01,1,0,0,Current,Cloud & IT,Technology,0,751317.53,0,-25.0,Low,0
+V0210,2025-12-01,1,0,1,Current,Customer Support,Technology,0,2283694.09,0,0.0,Low,0
+V0211,2025-12-01,0,0,0,Current,Facilities,Retail Banking,1,596864.64,10,0.0,Low,0
+V0212,2025-12-01,2,0,0,Current,Customer Support,Enterprise Services,0,179406.96,20,0.0,Low,0
+V0213,2025-12-01,2,0,2,Current,Cloud & IT,Retail Banking,1,1210894.34,50,40.0,High,1
+V0214,2025-12-01,1,0,0,Current,Professional Services,Technology,1,1346832.13,10,-40.0,Low,0
+V0215,2025-12-01,2,0,2,Current,Facilities,Technology,0,1004625.59,40,15.0,Medium,0
+V0216,2025-12-01,1,0,0,Current,Facilities,Operations,0,1110197.85,0,0.0,Low,0
+V0217,2025-12-01,4,1,2,Current,Cloud & IT,Operations,1,362935.01,75,20.0,High,1
+V0218,2025-12-01,0,1,0,Current,Cloud & IT,Enterprise Services,0,175977.59,25,5.0,Medium,0
+V0219,2025-12-01,2,0,2,Current,Professional Services,Operations,0,188148.58,40,-5.0,Medium,0
+V0220,2025-12-01,0,0,1,Current,Payments,Technology,1,80901.73,10,0.0,Low,0
+V0221,2025-12-01,0,0,0,Current,Payments,Enterprise Services,1,634532.3,10,-20.0,Low,0
+V0222,2025-12-01,1,0,0,Current,Customer Support,Technology,0,446058.92,0,-20.0,Low,0
+V0223,2025-12-01,1,0,0,Current,Facilities,Technology,0,301345.74,0,-45.0,Low,0
+V0224,2025-12-01,1,0,0,Current,Professional Services,Operations,1,18935.98,10,0.0,Low,0
+V0225,2025-12-01,0,0,1,Current,Payments,Operations,0,123989.33,0,0.0,Low,0
+V0226,2025-12-01,0,1,1,Current,Professional Services,Retail Banking,0,1677683.81,25,5.0,Medium,0
+V0227,2025-12-01,3,1,1,Current,Cloud & IT,Enterprise Services,0,235369.38,45,0.0,Medium,0
+V0228,2025-12-01,1,2,2,Current,Customer Support,Enterprise Services,0,726977.53,45,45.0,Medium,1
+V0229,2025-12-01,1,0,1,Current,Customer Support,Operations,0,105899.52,0,0.0,Low,0
+V0230,2025-12-01,0,0,5,Current,Cloud & IT,Enterprise Services,1,2379916.67,30,20.0,Medium,1
+V0231,2025-12-01,2,2,3,Overdue,Cloud & IT,Retail Banking,0,417303.72,90,50.0,High,1
+V0232,2025-12-01,0,0,2,Current,Payments,Technology,0,672693.07,20,20.0,Low,1
+V0233,2025-12-01,1,0,0,Current,Professional Services,Enterprise Services,0,6314491.39,0,0.0,Low,0
+V0234,2025-12-01,0,1,0,Current,Customer Support,Technology,0,2592372.69,25,25.0,Medium,1
+V0235,2025-12-01,0,1,0,Current,Professional Services,Retail Banking,0,348982.77,25,5.0,Medium,0
+V0236,2025-12-01,0,0,1,Current,Professional Services,Enterprise Services,0,254602.25,0,0.0,Low,0
+V0237,2025-12-01,1,0,1,Overdue,Customer Support,Technology,0,341772.46,25,25.0,Medium,1
+V0238,2025-12-01,0,0,2,Current,Facilities,Operations,0,856738.55,20,-50.0,Low,0
+V0239,2025-12-01,0,0,1,Current,Cloud & IT,Operations,0,435501.47,0,0.0,Low,0
+V0240,2025-12-01,1,0,0,Current,Cloud & IT,Enterprise Services,0,316548.4,0,-45.0,Low,0
+V0241,2025-12-01,0,0,0,Current,Professional Services,Technology,0,2455643.43,0,0.0,Low,0
+V0242,2025-12-01,0,0,1,Current,Facilities,Retail Banking,0,431218.03,0,0.0,Low,0
+V0243,2025-12-01,0,0,2,Overdue,Cloud & IT,Operations,1,6135167.89,55,25.0,High,1
+V0244,2025-12-01,0,0,0,Current,Customer Support,Technology,0,540265.96,0,0.0,Low,0
+V0245,2025-12-01,2,0,0,Current,Customer Support,Retail Banking,0,3484552.66,20,-50.0,Low,0
+V0246,2025-12-01,0,0,1,Current,Professional Services,Enterprise Services,0,724365.49,0,-25.0,Low,0
+V0247,2025-12-01,1,0,0,Current,Customer Support,Retail Banking,0,1410220.5,0,0.0,Low,0
+V0248,2025-12-01,0,0,0,Overdue,Payments,Technology,0,220340.17,25,-15.0,Medium,0
+V0249,2025-12-01,2,0,0,Current,Payments,Technology,1,191159.77,30,0.0,Medium,0
+V0250,2025-12-01,0,0,0,Current,Payments,Operations,1,810718.81,10,-25.0,Low,0
+V0251,2025-12-01,1,0,0,Current,Facilities,Retail Banking,0,1450485.04,0,0.0,Low,0
+V0252,2025-12-01,1,1,3,Overdue,Professional Services,Retail Banking,0,511080.38,70,70.0,High,1
+V0253,2025-12-01,1,0,0,Current,Customer Support,Technology,0,118772.76,0,0.0,Low,0
+V0254,2025-12-01,2,2,4,Overdue,Cloud & IT,Retail Banking,0,109503.94,90,45.0,High,1
+V0255,2025-12-01,1,0,3,Current,Cloud & IT,Operations,1,101737.37,30,-50.0,Medium,0
+V0256,2025-12-01,1,0,2,Current,Facilities,Retail Banking,0,69955.57,20,20.0,Low,1
+V0257,2025-12-01,2,1,1,Current,Professional Services,Enterprise Services,0,551520.28,45,45.0,Medium,1
+V0258,2025-12-01,1,0,1,Current,Cloud & IT,Retail Banking,1,1685458.71,10,-20.0,Low,0
+V0259,2025-12-01,0,0,0,Current,Cloud & IT,Technology,0,481779.89,0,0.0,Low,0
+V0260,2025-12-01,0,0,0,Current,Customer Support,Enterprise Services,0,40682.11,0,0.0,Low,0
+V0261,2025-12-01,0,0,2,Overdue,Cloud & IT,Technology,1,396393.82,55,5.0,High,1
+V0262,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,408775.39,0,0.0,Low,0
+V0263,2025-12-01,1,1,1,Current,Payments,Technology,0,4904180.81,25,25.0,Medium,1
+V0264,2025-12-01,0,0,1,Current,Cloud & IT,Retail Banking,0,98434.66,0,-45.0,Low,0
+V0265,2025-12-01,0,0,1,Current,Professional Services,Technology,1,318142.49,10,-20.0,Low,0
+V0266,2025-12-01,0,0,1,Current,Cloud & IT,Technology,0,3192892.96,0,-20.0,Low,0
+V0267,2025-12-01,1,0,1,Current,Payments,Retail Banking,0,802090.06,0,0.0,Low,0
+V0268,2025-12-01,1,0,2,Current,Cloud & IT,Retail Banking,0,908585.6,20,0.0,Low,0
+V0269,2025-12-01,2,1,1,Current,Cloud & IT,Technology,0,554622.44,45,25.0,Medium,1
+V0270,2025-12-01,2,0,2,Overdue,Cloud & IT,Enterprise Services,1,702877.49,75,20.0,High,1
+V0271,2025-12-01,0,0,1,Current,Cloud & IT,Operations,0,1150112.69,0,-20.0,Low,0
+V0272,2025-12-01,2,0,1,Current,Cloud & IT,Operations,1,200699.7,30,0.0,Medium,0
+V0273,2025-12-01,0,0,1,Current,Cloud & IT,Operations,1,1284479.89,10,0.0,Low,0
+V0274,2025-12-01,3,0,2,Current,Customer Support,Operations,0,107979.5,40,-5.0,Medium,0
+V0275,2025-12-01,1,0,0,Current,Facilities,Technology,0,701660.38,0,0.0,Low,0
+V0276,2025-12-01,1,1,3,Overdue,Payments,Operations,1,595177.56,80,5.0,High,1
+V0277,2025-12-01,0,0,2,Current,Payments,Technology,1,248221.71,30,20.0,Medium,1
+V0278,2025-12-01,0,1,1,Current,Customer Support,Technology,0,476892.41,25,0.0,Medium,0
+V0279,2025-12-01,3,0,0,Current,Professional Services,Operations,0,246521.83,20,0.0,Low,0
+V0280,2025-12-01,2,0,0,Current,Professional Services,Retail Banking,1,150411.26,30,20.0,Medium,1
+V0281,2025-12-01,0,0,1,Overdue,Cloud & IT,Enterprise Services,0,331380.91,25,25.0,Medium,1
+V0282,2025-12-01,2,0,1,Current,Cloud & IT,Operations,1,145163.0,30,-50.0,Medium,0
+V0283,2025-12-01,1,0,1,Current,Cloud & IT,Operations,0,697374.06,0,-20.0,Low,0
+V0284,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,1,137985.79,30,20.0,Medium,1
+V0285,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,1,1070005.91,10,0.0,Low,0
+V0286,2025-12-01,2,0,0,Overdue,Payments,Enterprise Services,0,133302.07,45,25.0,Medium,1
+V0287,2025-12-01,0,0,1,Current,Cloud & IT,Enterprise Services,1,262255.79,10,-20.0,Low,0
+V0288,2025-12-01,0,0,0,Current,Payments,Enterprise Services,0,245962.96,0,-25.0,Low,0
+V0289,2025-12-01,2,0,0,Current,Customer Support,Enterprise Services,0,2100448.4,20,20.0,Low,1
+V0290,2025-12-01,0,1,1,Overdue,Cloud & IT,Operations,1,703145.37,60,30.0,High,1
+V0291,2025-12-01,0,0,2,Overdue,Professional Services,Operations,0,387353.43,45,25.0,Medium,1
+V0292,2025-12-01,0,0,1,Current,Cloud & IT,Operations,0,846268.01,0,-50.0,Low,0
+V0293,2025-12-01,0,0,0,Current,Professional Services,Technology,0,48150.58,0,0.0,Low,0
+V0294,2025-12-01,2,1,2,Current,Cloud & IT,Retail Banking,0,466285.34,65,0.0,High,1
+V0295,2025-12-01,1,1,0,Unknown,Professional Services,Retail Banking,0,4400662.24,50,50.0,High,1
+V0296,2025-12-01,1,0,0,Current,Professional Services,Enterprise Services,0,565565.37,0,0.0,Low,0
+V0297,2025-12-01,0,0,0,Current,Professional Services,Technology,0,526867.56,0,0.0,Low,0
+V0298,2025-12-01,1,0,2,Overdue,Professional Services,Operations,0,893535.39,45,25.0,Medium,1
+V0299,2025-12-01,1,0,2,Current,Facilities,Technology,0,1309512.87,20,-5.0,Low,0
+V0300,2025-12-01,1,0,1,Current,Customer Support,Enterprise Services,0,54327.54,0,-45.0,Low,0
+V0301,2025-12-01,0,0,1,Current,Facilities,Operations,0,76836.95,0,-70.0,Low,0
+V0302,2025-12-01,2,1,7,Current,Cloud & IT,Technology,0,616196.03,65,0.0,High,1
+V0303,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,1,222712.23,30,20.0,Medium,1
+V0304,2025-12-01,0,2,3,Current,Customer Support,Enterprise Services,0,2070349.08,45,25.0,Medium,1
+V0305,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,345693.62,0,-25.0,Low,0
+V0306,2025-12-01,1,0,2,Current,Customer Support,Technology,0,58221.86,20,-45.0,Low,0
+V0307,2025-12-01,2,0,2,Overdue,Payments,Operations,1,121198.47,75,65.0,High,1
+V0308,2025-12-01,1,1,0,Current,Customer Support,Technology,0,23750.44,25,25.0,Medium,1
+V0309,2025-12-01,1,0,0,Current,Payments,Operations,1,377929.11,10,0.0,Low,0
+V0310,2025-12-01,0,0,1,Current,Cloud & IT,Retail Banking,1,397431.34,10,-20.0,Low,0
+V0311,2025-12-01,1,0,1,Current,Customer Support,Operations,0,306536.16,0,-20.0,Low,0
+V0312,2025-12-01,1,0,0,Overdue,Payments,Technology,0,1602005.67,25,-20.0,Medium,0
+V0313,2025-12-01,0,0,1,Overdue,Cloud & IT,Retail Banking,1,1827339.83,35,5.0,Medium,0
+V0314,2025-12-01,0,1,0,Current,Payments,Technology,1,405376.98,35,-20.0,Medium,1
+V0315,2025-12-01,0,0,0,Current,Payments,Technology,0,46715.76,0,0.0,Low,0
+V0316,2025-12-01,1,0,1,Current,Payments,Technology,1,964157.3,10,-20.0,Low,0
+V0317,2025-12-01,1,0,0,Current,Payments,Technology,1,900671.84,10,0.0,Low,0
+V0318,2025-12-01,0,0,0,Current,Facilities,Operations,0,687165.69,0,0.0,Low,0
+V0319,2025-12-01,0,0,0,Current,Payments,Enterprise Services,1,1439242.84,10,0.0,Low,0
+V0320,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,135766.14,0,0.0,Low,0
+V0321,2025-12-01,0,1,0,Current,Professional Services,Technology,0,4455415.7,25,25.0,Medium,1
+V0322,2025-12-01,2,0,0,Overdue,Customer Support,Technology,0,170182.98,45,20.0,Medium,1
+V0323,2025-12-01,0,0,0,Current,Payments,Operations,0,1114755.01,0,0.0,Low,0
+V0324,2025-12-01,1,0,1,Current,Customer Support,Retail Banking,0,76413.72,0,0.0,Low,0
+V0325,2025-12-01,0,0,1,Current,Professional Services,Retail Banking,0,175730.85,0,-20.0,Low,0
+V0326,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,0,2592168.94,0,0.0,Low,0
+V0327,2025-12-01,1,0,0,Current,Professional Services,Operations,0,366960.76,0,-20.0,Low,0
+V0328,2025-12-01,0,0,0,Current,Customer Support,Technology,0,1231711.06,0,-25.0,Low,0
+V0329,2025-12-01,2,0,1,Current,Customer Support,Technology,1,634537.03,30,0.0,Medium,0
+V0330,2025-12-01,0,0,1,Current,Payments,Technology,0,435628.91,0,0.0,Low,0
+V0331,2025-12-01,1,0,1,Current,Facilities,Technology,0,2191803.67,0,-25.0,Low,0
+V0332,2025-12-01,2,0,2,Current,Cloud & IT,Enterprise Services,1,376877.43,50,0.0,High,1
+V0333,2025-12-01,0,0,1,Current,Facilities,Operations,0,68953.53,0,-40.0,Low,0
+V0334,2025-12-01,0,1,2,Current,Professional Services,Enterprise Services,0,202083.43,45,0.0,Medium,0
+V0335,2025-12-01,1,0,2,Current,Cloud & IT,Retail Banking,1,896551.4,30,-45.0,Medium,0
+V0336,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,755443.31,0,0.0,Low,0
+V0337,2025-12-01,1,0,4,Current,Cloud & IT,Operations,1,87224.1,30,-25.0,Medium,0
+V0338,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,1,220405.26,10,0.0,Low,0
+V0339,2025-12-01,2,0,1,Current,Cloud & IT,Technology,0,257843.09,20,0.0,Low,0
+V0340,2025-12-01,0,0,5,Overdue,Professional Services,Technology,0,327087.65,45,20.0,Medium,1
+V0341,2025-12-01,0,0,3,Current,Cloud & IT,Operations,0,107634.34,20,-25.0,Low,0
+V0342,2025-12-01,0,0,1,Current,Professional Services,Operations,0,244945.69,0,0.0,Low,0
+V0343,2025-12-01,0,0,0,Current,Professional Services,Retail Banking,0,219372.94,0,0.0,Low,0
+V0344,2025-12-01,1,0,0,Current,Customer Support,Retail Banking,0,1142451.08,0,-20.0,Low,0
+V0345,2025-12-01,0,0,0,Current,Facilities,Retail Banking,0,1190677.99,0,0.0,Low,0
+V0346,2025-12-01,1,0,0,Current,Facilities,Operations,1,416486.15,10,0.0,Low,0
+V0347,2025-12-01,0,0,0,Current,Professional Services,Operations,0,317666.14,0,0.0,Low,0
+V0348,2025-12-01,1,0,0,Overdue,Payments,Enterprise Services,1,570299.39,35,5.0,Medium,0
+V0349,2025-12-01,0,0,0,Current,Customer Support,Technology,0,199140.8,0,-45.0,Low,0
+V0350,2025-12-01,1,0,2,Current,Cloud & IT,Retail Banking,1,138480.49,30,0.0,Medium,0
+V0351,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,0,173816.72,20,20.0,Low,1
+V0352,2025-12-01,0,0,5,Current,Cloud & IT,Enterprise Services,0,243216.07,20,20.0,Low,1
+V0353,2025-12-01,1,0,0,Current,Customer Support,Retail Banking,1,135968.54,10,-45.0,Low,0
+V0354,2025-12-01,1,1,1,Current,Customer Support,Operations,1,584355.91,35,-45.0,Medium,1
+V0355,2025-12-01,2,0,0,Overdue,Customer Support,Operations,0,1091089.44,45,25.0,Medium,1
+V0356,2025-12-01,0,0,1,Current,Customer Support,Operations,0,85322.36,0,-20.0,Low,0
+V0357,2025-12-01,1,0,1,Current,Facilities,Operations,0,502646.08,0,0.0,Low,0
+V0358,2025-12-01,0,0,0,Current,Facilities,Technology,1,383874.37,10,-45.0,Low,0
+V0359,2025-12-01,0,0,2,Current,Customer Support,Retail Banking,0,711876.38,20,20.0,Low,1
+V0360,2025-12-01,0,0,2,Overdue,Customer Support,Technology,0,482032.76,45,25.0,Medium,1
+V0361,2025-12-01,0,1,0,Current,Professional Services,Retail Banking,0,98818.57,25,25.0,Medium,1
+V0362,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,1,121950.65,30,-25.0,Medium,0
+V0363,2025-12-01,1,1,3,Current,Cloud & IT,Enterprise Services,1,505026.37,55,45.0,High,1
+V0364,2025-12-01,3,0,3,Current,Cloud & IT,Technology,1,1516110.92,50,40.0,High,1
+V0365,2025-12-01,0,0,1,Current,Facilities,Enterprise Services,0,42804.3,0,0.0,Low,0
+V0366,2025-12-01,0,0,0,Current,Payments,Technology,1,715186.94,10,0.0,Low,0
+V0367,2025-12-01,0,0,0,Current,Facilities,Operations,1,1809541.77,10,0.0,Low,0
+V0368,2025-12-01,1,0,3,Current,Facilities,Technology,0,413193.6,20,20.0,Low,1
+V0369,2025-12-01,0,0,0,Current,Payments,Technology,0,895576.34,0,-20.0,Low,0
+V0370,2025-12-01,0,0,0,Current,Professional Services,Technology,0,225623.74,0,-20.0,Low,0
+V0371,2025-12-01,0,0,1,Current,Facilities,Technology,0,428779.11,0,0.0,Low,0
+V0372,2025-12-01,1,0,1,Current,Payments,Enterprise Services,0,82206.95,0,0.0,Low,0
+V0373,2025-12-01,0,0,1,Current,Payments,Technology,1,37094.44,10,0.0,Low,0
+V0374,2025-12-01,0,0,2,Unknown,Payments,Operations,0,1379238.9,45,0.0,Medium,1
+V0375,2025-12-01,1,0,0,Overdue,Cloud & IT,Retail Banking,1,165463.45,35,5.0,Medium,0
+V0376,2025-12-01,1,0,0,Current,Cloud & IT,Enterprise Services,1,296238.27,10,-45.0,Low,0
+V0377,2025-12-01,1,0,0,Current,Professional Services,Enterprise Services,0,106394.96,0,0.0,Low,0
+V0378,2025-12-01,0,0,0,Current,Customer Support,Technology,0,103676.77,0,-25.0,Low,0
+V0379,2025-12-01,0,0,1,Current,Payments,Enterprise Services,1,403841.81,10,0.0,Low,0
+V0380,2025-12-01,0,0,0,Current,Facilities,Retail Banking,0,219139.78,0,-25.0,Low,0
+V0381,2025-12-01,0,1,0,Overdue,Customer Support,Technology,0,741009.04,50,50.0,High,1
+V0382,2025-12-01,0,0,1,Current,Professional Services,Operations,0,804352.0,0,-25.0,Low,0
+V0383,2025-12-01,0,0,0,Current,Facilities,Enterprise Services,1,695881.46,10,0.0,Low,0
+V0384,2025-12-01,1,0,1,Current,Customer Support,Operations,0,635686.55,0,-20.0,Low,0
+V0385,2025-12-01,0,0,0,Overdue,Payments,Technology,0,2773290.35,25,0.0,Medium,0
+V0386,2025-12-01,1,0,1,Current,Professional Services,Enterprise Services,0,151092.4,0,0.0,Low,0
+V0387,2025-12-01,1,1,1,Current,Facilities,Enterprise Services,0,460271.42,25,0.0,Medium,0
+V0388,2025-12-01,0,0,0,Overdue,Professional Services,Enterprise Services,0,1699694.02,25,25.0,Medium,1
+V0389,2025-12-01,2,0,0,Current,Cloud & IT,Enterprise Services,0,1964982.29,20,0.0,Low,0
+V0390,2025-12-01,0,0,1,Current,Professional Services,Enterprise Services,0,102340.42,0,-25.0,Low,0
+V0391,2025-12-01,4,0,0,Current,Customer Support,Operations,0,346767.23,20,-25.0,Low,0
+V0392,2025-12-01,1,0,1,Current,Cloud & IT,Technology,1,2178034.03,10,-25.0,Low,0
+V0393,2025-12-01,0,1,3,Current,Customer Support,Retail Banking,0,855025.88,45,20.0,Medium,1
+V0394,2025-12-01,1,0,0,Current,Facilities,Technology,0,606093.37,0,0.0,Low,0
+V0395,2025-12-01,1,3,1,Overdue,Cloud & IT,Operations,1,384826.11,60,5.0,High,1
+V0396,2025-12-01,0,1,0,Current,Customer Support,Retail Banking,1,320558.15,35,-20.0,Medium,1
+V0397,2025-12-01,2,1,0,Current,Professional Services,Enterprise Services,0,671346.7,45,25.0,Medium,1
+V0398,2025-12-01,0,0,2,Current,Payments,Operations,0,370418.4,20,0.0,Low,0
+V0399,2025-12-01,4,0,1,Current,Customer Support,Operations,0,466570.08,20,0.0,Low,0
+V0400,2025-12-01,2,0,2,Current,Customer Support,Retail Banking,0,533096.95,40,40.0,Medium,1
+V0401,2025-12-01,0,0,0,Current,Payments,Technology,0,231913.87,0,0.0,Low,0
+V0402,2025-12-01,0,2,3,Current,Professional Services,Retail Banking,0,877947.71,45,25.0,Medium,1
+V0403,2025-12-01,0,0,0,Current,Facilities,Retail Banking,0,12063188.65,0,0.0,Low,0
+V0404,2025-12-01,0,0,0,Current,Cloud & IT,Retail Banking,0,69238.66,0,0.0,Low,0
+V0405,2025-12-01,1,0,1,Current,Professional Services,Operations,1,698306.77,10,0.0,Low,0
+V0406,2025-12-01,1,0,2,Current,Professional Services,Enterprise Services,0,211883.29,20,20.0,Low,1
+V0407,2025-12-01,0,0,0,Current,Payments,Operations,0,922776.96,0,0.0,Low,0
+V0408,2025-12-01,0,0,1,Current,Professional Services,Retail Banking,0,514635.02,0,0.0,Low,0
+V0409,2025-12-01,1,0,2,Current,Cloud & IT,Operations,0,1130352.68,20,-5.0,Low,0
+V0410,2025-12-01,0,0,2,Current,Professional Services,Technology,0,1781662.07,20,-25.0,Low,0
+V0411,2025-12-01,1,0,0,Current,Facilities,Retail Banking,0,604201.62,0,0.0,Low,0
+V0412,2025-12-01,2,0,3,Current,Facilities,Technology,1,1698502.46,50,20.0,High,1
+V0413,2025-12-01,1,0,1,Overdue,Cloud & IT,Enterprise Services,1,37096.29,35,-20.0,Medium,0
+V0414,2025-12-01,0,0,0,Overdue,Professional Services,Retail Banking,1,2812255.89,35,25.0,Medium,1
+V0415,2025-12-01,0,0,4,Overdue,Cloud & IT,Operations,1,738641.8,55,45.0,High,1
+V0416,2025-12-01,2,1,2,Current,Cloud & IT,Operations,1,1600181.62,75,45.0,High,1
+V0417,2025-12-01,0,0,1,Current,Cloud & IT,Retail Banking,0,127789.12,0,0.0,Low,0
+V0418,2025-12-01,1,0,0,Overdue,Facilities,Operations,0,196055.51,25,-15.0,Medium,0
+V0419,2025-12-01,0,0,3,Current,Cloud & IT,Operations,0,574084.64,20,-45.0,Low,0
+V0420,2025-12-01,0,0,0,Current,Professional Services,Operations,0,479864.15,0,0.0,Low,0
+V0421,2025-12-01,1,0,1,Current,Facilities,Operations,0,667553.92,0,0.0,Low,0
+V0422,2025-12-01,2,1,0,Current,Cloud & IT,Enterprise Services,1,1611968.53,55,20.0,High,1
+V0423,2025-12-01,1,0,2,Current,Cloud & IT,Technology,1,70140.64,30,-5.0,Medium,0
+V0424,2025-12-01,0,0,0,Current,Cloud & IT,Enterprise Services,1,1427165.66,10,-65.0,Low,0
+V0425,2025-12-01,0,3,0,Current,Customer Support,Operations,0,493417.08,25,25.0,Medium,1
+V0426,2025-12-01,0,0,1,Current,Professional Services,Retail Banking,0,390756.53,0,-20.0,Low,0
+V0427,2025-12-01,0,0,0,Current,Cloud & IT,Technology,0,96932.8,0,-40.0,Low,0
+V0428,2025-12-01,1,0,1,Current,Professional Services,Operations,1,850307.68,10,0.0,Low,0
+V0429,2025-12-01,1,0,1,Overdue,Cloud & IT,Enterprise Services,1,34354.26,35,0.0,Medium,0
+V0430,2025-12-01,1,0,0,Overdue,Professional Services,Operations,0,997725.45,25,-45.0,Medium,0
+V0431,2025-12-01,1,0,1,Current,Professional Services,Technology,0,94720.3,0,0.0,Low,0
+V0432,2025-12-01,0,0,2,Current,Facilities,Retail Banking,0,518556.21,20,0.0,Low,0
+V0433,2025-12-01,0,0,2,Overdue,Facilities,Technology,0,428872.21,45,20.0,Medium,1
+V0434,2025-12-01,1,0,2,Current,Professional Services,Operations,0,1770003.29,20,20.0,Low,1
+V0435,2025-12-01,0,0,4,Overdue,Cloud & IT,Operations,1,401707.43,55,45.0,High,1
+V0436,2025-12-01,1,0,4,Current,Cloud & IT,Retail Banking,0,227851.09,20,0.0,Low,0
+V0437,2025-12-01,1,0,5,Current,Cloud & IT,Retail Banking,1,280053.81,30,0.0,Medium,0
+V0438,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,1983098.43,0,0.0,Low,0
+V0439,2025-12-01,1,0,0,Current,Facilities,Enterprise Services,1,881981.77,10,0.0,Low,0
+V0440,2025-12-01,0,0,0,Current,Customer Support,Technology,0,319913.85,0,-40.0,Low,0
+V0441,2025-12-01,0,0,1,Current,Professional Services,Operations,0,376965.5,0,0.0,Low,0
+V0442,2025-12-01,2,2,0,Current,Cloud & IT,Technology,1,87212.7,55,45.0,High,1
+V0443,2025-12-01,1,0,1,Current,Facilities,Technology,0,749619.95,0,0.0,Low,0
+V0444,2025-12-01,0,0,0,Current,Cloud & IT,Technology,0,70558.87,0,0.0,Low,0
+V0445,2025-12-01,1,0,1,Current,Payments,Retail Banking,0,1117915.24,0,-45.0,Low,0
+V0446,2025-12-01,0,1,2,Current,Facilities,Enterprise Services,0,563252.76,45,45.0,Medium,1
+V0447,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,6754010.13,0,0.0,Low,0
+V0448,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,1,145779.56,10,-50.0,Low,0
+V0449,2025-12-01,0,1,1,Overdue,Cloud & IT,Enterprise Services,1,436730.55,60,30.0,High,1
+V0450,2025-12-01,0,0,0,Current,Customer Support,Technology,0,3534620.41,0,0.0,Low,0
+V0451,2025-12-01,2,0,0,Current,Cloud & IT,Enterprise Services,1,1813063.66,30,20.0,Medium,1
+V0452,2025-12-01,0,1,1,Current,Professional Services,Enterprise Services,0,227331.99,25,25.0,Medium,1
+V0453,2025-12-01,2,0,0,Current,Facilities,Technology,0,625536.01,20,20.0,Low,1
+V0454,2025-12-01,1,0,0,Current,Cloud & IT,Operations,0,490018.93,0,-40.0,Low,0
+V0455,2025-12-01,3,0,1,Current,Cloud & IT,Enterprise Services,1,666737.34,30,20.0,Medium,1
+V0456,2025-12-01,1,0,2,Current,Cloud & IT,Operations,1,226715.57,30,-20.0,Medium,0
+V0457,2025-12-01,0,0,0,Current,Professional Services,Enterprise Services,0,443187.21,0,0.0,Low,0
+V0458,2025-12-01,0,0,1,Overdue,Customer Support,Enterprise Services,0,84300.44,25,25.0,Medium,1
+V0459,2025-12-01,2,0,1,Current,Facilities,Operations,0,567295.61,20,0.0,Low,0
+V0460,2025-12-01,0,1,2,Current,Customer Support,Technology,0,802127.41,45,5.0,Medium,0
+V0461,2025-12-01,0,0,0,Overdue,Customer Support,Operations,0,380727.3,25,-20.0,Medium,0
+V0462,2025-12-01,2,0,2,Overdue,Cloud & IT,Technology,0,82738.81,65,25.0,High,1
+V0463,2025-12-01,0,0,0,Current,Professional Services,Operations,0,1450450.93,0,-20.0,Low,0
+V0464,2025-12-01,1,0,1,Current,Payments,Retail Banking,0,730129.75,0,-50.0,Low,0
+V0465,2025-12-01,0,0,1,Overdue,Customer Support,Operations,1,220000.12,35,5.0,Medium,0
+V0466,2025-12-01,0,0,2,Current,Facilities,Technology,0,359094.01,20,20.0,Low,1
+V0467,2025-12-01,1,0,1,Current,Customer Support,Operations,1,93832.23,10,0.0,Low,0
+V0468,2025-12-01,0,0,0,Current,Professional Services,Retail Banking,0,158268.6,0,0.0,Low,0
+V0469,2025-12-01,1,0,3,Current,Cloud & IT,Technology,1,270602.85,30,0.0,Medium,0
+V0470,2025-12-01,3,0,3,Current,Customer Support,Technology,0,1888442.35,40,20.0,Medium,1
+V0471,2025-12-01,0,0,0,Current,Payments,Enterprise Services,0,241964.49,0,-25.0,Low,0
+V0472,2025-12-01,0,0,1,Current,Customer Support,Technology,0,988787.8,0,0.0,Low,0
+V0473,2025-12-01,1,0,3,Current,Cloud & IT,Operations,0,270452.61,20,-5.0,Low,0
+V0474,2025-12-01,3,0,2,Current,Cloud & IT,Technology,1,642256.04,50,40.0,High,1
+V0475,2025-12-01,1,0,0,Current,Payments,Technology,0,418513.72,0,-20.0,Low,0
+V0476,2025-12-01,1,0,1,Current,Payments,Operations,1,1277431.86,10,0.0,Low,0
+V0477,2025-12-01,1,0,1,Current,Payments,Retail Banking,0,271497.31,0,0.0,Low,0
+V0478,2025-12-01,1,1,3,Overdue,Customer Support,Technology,0,86700.85,70,5.0,High,1
+V0479,2025-12-01,0,0,1,Overdue,Customer Support,Technology,0,106922.13,25,-20.0,Medium,0
+V0480,2025-12-01,0,0,0,Current,Payments,Technology,0,272374.91,0,0.0,Low,0
+V0481,2025-12-01,0,0,1,Current,Payments,Retail Banking,1,123751.9,10,-20.0,Low,0
+V0482,2025-12-01,0,0,3,Current,Cloud & IT,Enterprise Services,1,767760.58,30,-5.0,Medium,0
+V0483,2025-12-01,1,0,3,Current,Customer Support,Technology,0,292920.06,20,20.0,Low,1
+V0484,2025-12-01,1,1,0,Current,Payments,Operations,0,6662912.14,25,25.0,Medium,1
+V0485,2025-12-01,2,1,1,Current,Cloud & IT,Operations,0,72295.27,45,20.0,Medium,1
+V0486,2025-12-01,2,0,0,Current,Payments,Operations,1,611699.54,30,20.0,Medium,1
+V0487,2025-12-01,0,0,0,Current,Customer Support,Technology,0,141386.38,0,0.0,Low,0
+V0488,2025-12-01,2,0,1,Overdue,Cloud & IT,Technology,0,284150.28,45,45.0,Medium,1
+V0489,2025-12-01,0,0,0,Current,Customer Support,Retail Banking,0,571238.12,0,0.0,Low,0
+V0490,2025-12-01,0,1,0,Current,Customer Support,Operations,0,37876.7,25,0.0,Medium,0
+V0491,2025-12-01,0,2,0,Current,Facilities,Operations,0,634446.81,25,5.0,Medium,0
+V0492,2025-12-01,0,0,0,Current,Customer Support,Operations,0,3965720.88,0,0.0,Low,0
+V0493,2025-12-01,2,0,1,Current,Facilities,Enterprise Services,0,296919.96,20,20.0,Low,1
+V0494,2025-12-01,0,0,0,Current,Payments,Retail Banking,0,650690.02,0,0.0,Low,0
+V0495,2025-12-01,0,0,2,Current,Facilities,Operations,1,1509688.45,30,20.0,Medium,1
+V0496,2025-12-01,2,0,3,Overdue,Customer Support,Technology,0,408256.59,65,65.0,High,1
+V0497,2025-12-01,1,0,2,Overdue,Customer Support,Enterprise Services,0,258059.07,45,20.0,Medium,1
+V0498,2025-12-01,0,2,1,Current,Customer Support,Enterprise Services,0,40002.21,25,25.0,Medium,1
+V0499,2025-12-01,1,0,2,Current,Payments,Technology,1,989633.34,30,-20.0,Medium,0
+V0500,2025-12-01,2,0,0,Current,Customer Support,Enterprise Services,0,431712.33,20,-25.0,Low,0

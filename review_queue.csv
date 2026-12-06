@@ -1,0 +1,157 @@
+vendor_id,month,control_failures,severe_incidents,sla_breaches,assessment_status,category,business_owner,critical,annual_spend,risk_score,score_change,risk_tier,review_flag,review_reason,recommended_action,proposed_review_owner
+V0231,2025-12-01,2,2,3,Overdue,Cloud & IT,Retail Banking,0,417303.72,90,50.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0254,2025-12-01,2,2,4,Overdue,Cloud & IT,Retail Banking,0,109503.94,90,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0086,2025-12-01,0,1,2,Overdue,Cloud & IT,Retail Banking,1,169077.71,80,50.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Retail Banking
+V0153,2025-12-01,1,1,5,Overdue,Cloud & IT,Enterprise Services,1,141536.55,80,30.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0276,2025-12-01,1,1,3,Overdue,Payments,Operations,1,595177.56,80,5.0,High,1,High score; Critical service incident,Escalate for incident review,Operations
+V0129,2025-12-01,2,1,1,Overdue,Cloud & IT,Technology,1,792454.31,80,-20.0,High,1,High score; Critical service incident,Escalate for incident review,Technology
+V0307,2025-12-01,2,0,2,Overdue,Payments,Operations,1,121198.47,75,65.0,High,1,High score; Score increased 20+ points,Request owner risk review,Operations
+V0206,2025-12-01,2,0,2,Overdue,Cloud & IT,Enterprise Services,1,504248.46,75,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0416,2025-12-01,2,1,2,Current,Cloud & IT,Operations,1,1600181.62,75,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0152,2025-12-01,2,1,4,Current,Professional Services,Operations,1,740175.47,75,40.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0175,2025-12-01,2,2,2,Current,Cloud & IT,Technology,1,707887.9,75,25.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Technology
+V0217,2025-12-01,4,1,2,Current,Cloud & IT,Operations,1,362935.01,75,20.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0270,2025-12-01,2,0,2,Overdue,Cloud & IT,Enterprise Services,1,702877.49,75,20.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0037,2025-12-01,2,0,2,Overdue,Cloud & IT,Retail Banking,1,1416966.9,75,-5.0,High,1,High score,Request owner risk review,Retail Banking
+V0131,2025-12-01,2,1,2,Current,Cloud & IT,Retail Banking,1,157056.87,75,-5.0,High,1,High score; Critical service incident,Escalate for incident review,Retail Banking
+V0032,2025-12-01,0,1,2,Overdue,Professional Services,Technology,0,526910.13,70,70.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0121,2025-12-01,0,1,2,Overdue,Customer Support,Enterprise Services,0,769248.04,70,70.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0252,2025-12-01,1,1,3,Overdue,Professional Services,Retail Banking,0,511080.38,70,70.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0150,2025-12-01,0,1,4,Overdue,Cloud & IT,Enterprise Services,0,1261989.57,70,50.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0161,2025-12-01,2,1,1,Overdue,Cloud & IT,Enterprise Services,0,476047.48,70,20.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0478,2025-12-01,1,1,3,Overdue,Customer Support,Technology,0,86700.85,70,5.0,High,1,High score,Request owner risk review,Technology
+V0136,2025-12-01,2,1,3,Current,Cloud & IT,Retail Banking,0,433627.15,65,65.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0496,2025-12-01,2,0,3,Overdue,Customer Support,Technology,0,408256.59,65,65.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0111,2025-12-01,2,0,2,Overdue,Customer Support,Operations,0,628849.37,65,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Operations
+V0462,2025-12-01,2,0,2,Overdue,Cloud & IT,Technology,0,82738.81,65,25.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0294,2025-12-01,2,1,2,Current,Cloud & IT,Retail Banking,0,466285.34,65,0.0,High,1,High score,Request owner risk review,Retail Banking
+V0302,2025-12-01,2,1,7,Current,Cloud & IT,Technology,0,616196.03,65,0.0,High,1,High score,Request owner risk review,Technology
+V0290,2025-12-01,0,1,1,Overdue,Cloud & IT,Operations,1,703145.37,60,30.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0449,2025-12-01,0,1,1,Overdue,Cloud & IT,Enterprise Services,1,436730.55,60,30.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0395,2025-12-01,1,3,1,Overdue,Cloud & IT,Operations,1,384826.11,60,5.0,High,1,High score; Critical service incident,Escalate for incident review,Operations
+V0072,2025-12-01,2,1,0,Current,Payments,Retail Banking,1,644023.78,55,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Retail Banking
+V0107,2025-12-01,0,1,2,Current,Customer Support,Enterprise Services,1,211809.01,55,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0188,2025-12-01,5,1,1,Current,Cloud & IT,Operations,1,342359.54,55,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0207,2025-12-01,0,0,2,Overdue,Cloud & IT,Technology,1,385020.26,55,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0363,2025-12-01,1,1,3,Current,Cloud & IT,Enterprise Services,1,505026.37,55,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0415,2025-12-01,0,0,4,Overdue,Cloud & IT,Operations,1,738641.8,55,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Operations
+V0435,2025-12-01,0,0,4,Overdue,Cloud & IT,Operations,1,401707.43,55,45.0,High,1,High score; Score increased 20+ points,Request owner risk review,Operations
+V0442,2025-12-01,2,2,0,Current,Cloud & IT,Technology,1,87212.7,55,45.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Technology
+V0005,2025-12-01,1,0,2,Overdue,Cloud & IT,Enterprise Services,1,131282.28,55,25.0,High,1,High score; Score increased 20+ points,Request owner risk review,Enterprise Services
+V0098,2025-12-01,0,1,2,Current,Cloud & IT,Enterprise Services,1,1184732.22,55,25.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0146,2025-12-01,2,1,0,Current,Payments,Operations,1,369771.7,55,25.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0243,2025-12-01,0,0,2,Overdue,Cloud & IT,Operations,1,6135167.89,55,25.0,High,1,High score; Score increased 20+ points,Request owner risk review,Operations
+V0422,2025-12-01,2,1,0,Current,Cloud & IT,Enterprise Services,1,1611968.53,55,20.0,High,1,High score; Critical service incident; Score increased 20+ points,Escalate for incident review,Enterprise Services
+V0261,2025-12-01,0,0,2,Overdue,Cloud & IT,Technology,1,396393.82,55,5.0,High,1,High score,Request owner risk review,Technology
+V0192,2025-12-01,1,0,2,Overdue,Cloud & IT,Operations,1,1049828.81,55,0.0,High,1,High score,Request owner risk review,Operations
+V0213,2025-12-01,2,0,2,Current,Cloud & IT,Retail Banking,1,1210894.34,50,40.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0364,2025-12-01,3,0,3,Current,Cloud & IT,Technology,1,1516110.92,50,40.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0474,2025-12-01,3,0,2,Current,Cloud & IT,Technology,1,642256.04,50,40.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0412,2025-12-01,2,0,3,Current,Facilities,Technology,1,1698502.46,50,20.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0332,2025-12-01,2,0,2,Current,Cloud & IT,Enterprise Services,1,376877.43,50,0.0,High,1,High score,Request owner risk review,Enterprise Services
+V0085,2025-12-01,2,0,3,Current,Cloud & IT,Technology,1,136870.28,50,-10.0,High,1,High score,Request owner risk review,Technology
+V0133,2025-12-01,1,1,0,Overdue,Customer Support,Retail Banking,0,700484.71,50,50.0,High,1,High score; Score increased 20+ points,Request owner risk review,Retail Banking
+V0295,2025-12-01,1,1,0,Unknown,Professional Services,Retail Banking,0,4400662.24,50,50.0,High,1,High score; Missing assessment status; Score increased 20+ points,Validate assessment evidence,Retail Banking
+V0381,2025-12-01,0,1,0,Overdue,Customer Support,Technology,0,741009.04,50,50.0,High,1,High score; Score increased 20+ points,Request owner risk review,Technology
+V0035,2025-12-01,1,1,3,Current,Customer Support,Enterprise Services,0,404852.89,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0066,2025-12-01,0,1,3,Current,Customer Support,Retail Banking,0,384680.33,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0081,2025-12-01,0,0,2,Overdue,Facilities,Enterprise Services,0,649140.5,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0132,2025-12-01,2,1,1,Current,Professional Services,Enterprise Services,0,6204769.72,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0163,2025-12-01,1,0,3,Overdue,Cloud & IT,Operations,0,901380.54,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0228,2025-12-01,1,2,2,Current,Customer Support,Enterprise Services,0,726977.53,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0257,2025-12-01,2,1,1,Current,Professional Services,Enterprise Services,0,551520.28,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0446,2025-12-01,0,1,2,Current,Facilities,Enterprise Services,0,563252.76,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0488,2025-12-01,2,0,1,Overdue,Cloud & IT,Technology,0,284150.28,45,45.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0016,2025-12-01,2,0,1,Overdue,Cloud & IT,Operations,0,911463.23,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0042,2025-12-01,2,1,0,Current,Professional Services,Enterprise Services,0,244915.08,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0118,2025-12-01,2,0,0,Overdue,Facilities,Retail Banking,0,149905.05,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0201,2025-12-01,2,0,0,Overdue,Facilities,Operations,0,2201607.2,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0269,2025-12-01,2,1,1,Current,Cloud & IT,Technology,0,554622.44,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0286,2025-12-01,2,0,0,Overdue,Payments,Enterprise Services,0,133302.07,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0291,2025-12-01,0,0,2,Overdue,Professional Services,Operations,0,387353.43,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0298,2025-12-01,1,0,2,Overdue,Professional Services,Operations,0,893535.39,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0304,2025-12-01,0,2,3,Current,Customer Support,Enterprise Services,0,2070349.08,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0355,2025-12-01,2,0,0,Overdue,Customer Support,Operations,0,1091089.44,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0360,2025-12-01,0,0,2,Overdue,Customer Support,Technology,0,482032.76,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0397,2025-12-01,2,1,0,Current,Professional Services,Enterprise Services,0,671346.7,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0402,2025-12-01,0,2,3,Current,Professional Services,Retail Banking,0,877947.71,45,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0084,2025-12-01,0,0,2,Overdue,Cloud & IT,Retail Banking,0,236201.71,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0104,2025-12-01,0,3,3,Current,Professional Services,Technology,0,739440.28,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0322,2025-12-01,2,0,0,Overdue,Customer Support,Technology,0,170182.98,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0340,2025-12-01,0,0,5,Overdue,Professional Services,Technology,0,327087.65,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0393,2025-12-01,0,1,3,Current,Customer Support,Retail Banking,0,855025.88,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0433,2025-12-01,0,0,2,Overdue,Facilities,Technology,0,428872.21,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0485,2025-12-01,2,1,1,Current,Cloud & IT,Operations,0,72295.27,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0497,2025-12-01,1,0,2,Overdue,Customer Support,Enterprise Services,0,258059.07,45,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0374,2025-12-01,0,0,2,Unknown,Payments,Operations,0,1379238.9,45,0.0,Medium,1,Missing assessment status,Validate assessment evidence,Operations
+V0006,2025-12-01,2,0,2,Current,Professional Services,Technology,0,2100007.02,40,40.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0400,2025-12-01,2,0,2,Current,Customer Support,Retail Banking,0,533096.95,40,40.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0069,2025-12-01,2,0,2,Current,Cloud & IT,Operations,0,53342.42,40,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0165,2025-12-01,2,0,6,Current,Customer Support,Enterprise Services,0,673574.95,40,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0470,2025-12-01,3,0,3,Current,Customer Support,Technology,0,1888442.35,40,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0097,2025-12-01,0,0,0,Overdue,Payments,Enterprise Services,1,133519.01,35,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0103,2025-12-01,1,0,1,Overdue,Payments,Technology,1,391117.72,35,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0125,2025-12-01,1,0,1,Overdue,Cloud & IT,Retail Banking,1,9643745.03,35,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0157,2025-12-01,0,1,0,Current,Payments,Operations,1,92389.6,35,25.0,Medium,1,Critical service incident; Score increased 20+ points,Escalate for incident review,Operations
+V0414,2025-12-01,0,0,0,Overdue,Professional Services,Retail Banking,1,2812255.89,35,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0155,2025-12-01,1,1,0,Current,Cloud & IT,Retail Banking,1,1924541.77,35,-20.0,Medium,1,Critical service incident,Escalate for incident review,Retail Banking
+V0204,2025-12-01,1,1,1,Current,Cloud & IT,Operations,1,1461595.65,35,-20.0,Medium,1,Critical service incident,Escalate for incident review,Operations
+V0314,2025-12-01,0,1,0,Current,Payments,Technology,1,405376.98,35,-20.0,Medium,1,Critical service incident,Escalate for incident review,Technology
+V0396,2025-12-01,0,1,0,Current,Customer Support,Retail Banking,1,320558.15,35,-20.0,Medium,1,Critical service incident,Escalate for incident review,Retail Banking
+V0354,2025-12-01,1,1,1,Current,Customer Support,Operations,1,584355.91,35,-45.0,Medium,1,Critical service incident,Escalate for incident review,Operations
+V0018,2025-12-01,0,0,4,Current,Cloud & IT,Retail Banking,1,142195.01,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0027,2025-12-01,2,0,0,Current,Customer Support,Retail Banking,1,1992058.16,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0059,2025-12-01,1,0,3,Current,Cloud & IT,Operations,1,323696.25,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0099,2025-12-01,1,0,3,Current,Cloud & IT,Enterprise Services,1,232669.59,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0123,2025-12-01,3,0,0,Current,Cloud & IT,Retail Banking,1,818646.84,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0168,2025-12-01,2,0,0,Current,Professional Services,Enterprise Services,1,20873.58,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0230,2025-12-01,0,0,5,Current,Cloud & IT,Enterprise Services,1,2379916.67,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0277,2025-12-01,0,0,2,Current,Payments,Technology,1,248221.71,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0280,2025-12-01,2,0,0,Current,Professional Services,Retail Banking,1,150411.26,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0284,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,1,137985.79,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0303,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,1,222712.23,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0451,2025-12-01,2,0,0,Current,Cloud & IT,Enterprise Services,1,1813063.66,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0455,2025-12-01,3,0,1,Current,Cloud & IT,Enterprise Services,1,666737.34,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0486,2025-12-01,2,0,0,Current,Payments,Operations,1,611699.54,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0495,2025-12-01,0,0,2,Current,Facilities,Operations,1,1509688.45,30,20.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0010,2025-12-01,1,1,0,Current,Customer Support,Retail Banking,0,1156391.23,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0033,2025-12-01,0,1,1,Current,Payments,Technology,0,310716.34,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0063,2025-12-01,0,0,1,Overdue,Customer Support,Technology,0,252780.2,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0110,2025-12-01,0,0,1,Overdue,Professional Services,Operations,0,87625.49,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0134,2025-12-01,0,0,0,Unknown,Payments,Operations,0,218487.94,25,25.0,Medium,1,Missing assessment status; Score increased 20+ points,Validate assessment evidence,Operations
+V0138,2025-12-01,0,1,1,Current,Customer Support,Technology,0,907546.57,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0181,2025-12-01,1,1,1,Current,Professional Services,Retail Banking,0,62421.19,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0185,2025-12-01,0,0,1,Overdue,Facilities,Retail Banking,0,920894.87,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0234,2025-12-01,0,1,0,Current,Customer Support,Technology,0,2592372.69,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0237,2025-12-01,1,0,1,Overdue,Customer Support,Technology,0,341772.46,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0263,2025-12-01,1,1,1,Current,Payments,Technology,0,4904180.81,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0281,2025-12-01,0,0,1,Overdue,Cloud & IT,Enterprise Services,0,331380.91,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0308,2025-12-01,1,1,0,Current,Customer Support,Technology,0,23750.44,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0321,2025-12-01,0,1,0,Current,Professional Services,Technology,0,4455415.7,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Technology
+V0361,2025-12-01,0,1,0,Current,Professional Services,Retail Banking,0,98818.57,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0388,2025-12-01,0,0,0,Overdue,Professional Services,Enterprise Services,0,1699694.02,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0425,2025-12-01,0,3,0,Current,Customer Support,Operations,0,493417.08,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0452,2025-12-01,0,1,1,Current,Professional Services,Enterprise Services,0,227331.99,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0458,2025-12-01,0,0,1,Overdue,Customer Support,Enterprise Services,0,84300.44,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0484,2025-12-01,1,1,0,Current,Payments,Operations,0,6662912.14,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Operations
+V0498,2025-12-01,0,2,1,Current,Customer Support,Enterprise Services,0,40002.21,25,25.0,Medium,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0008,2025-12-01,1,0,3,Current,Facilities,Technology,0,2022045.41,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0015,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,0,904822.8,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0036,2025-12-01,2,0,1,Current,Cloud & IT,Enterprise Services,0,87963.61,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0052,2025-12-01,1,0,2,Current,Cloud & IT,Operations,0,430607.05,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Operations
+V0053,2025-12-01,1,0,2,Current,Facilities,Operations,0,194918.57,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Operations
+V0139,2025-12-01,4,0,0,Current,Facilities,Retail Banking,0,118057.79,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0176,2025-12-01,0,0,2,Current,Cloud & IT,Enterprise Services,0,178544.68,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0232,2025-12-01,0,0,2,Current,Payments,Technology,0,672693.07,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0256,2025-12-01,1,0,2,Current,Facilities,Retail Banking,0,69955.57,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0289,2025-12-01,2,0,0,Current,Customer Support,Enterprise Services,0,2100448.4,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0351,2025-12-01,1,0,2,Current,Customer Support,Retail Banking,0,173816.72,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0352,2025-12-01,0,0,5,Current,Cloud & IT,Enterprise Services,0,243216.07,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0359,2025-12-01,0,0,2,Current,Customer Support,Retail Banking,0,711876.38,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Retail Banking
+V0368,2025-12-01,1,0,3,Current,Facilities,Technology,0,413193.6,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0406,2025-12-01,1,0,2,Current,Professional Services,Enterprise Services,0,211883.29,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
+V0434,2025-12-01,1,0,2,Current,Professional Services,Operations,0,1770003.29,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Operations
+V0453,2025-12-01,2,0,0,Current,Facilities,Technology,0,625536.01,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0466,2025-12-01,0,0,2,Current,Facilities,Technology,0,359094.01,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0483,2025-12-01,1,0,3,Current,Customer Support,Technology,0,292920.06,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Technology
+V0493,2025-12-01,2,0,1,Current,Facilities,Enterprise Services,0,296919.96,20,20.0,Low,1,Score increased 20+ points,Request owner risk review,Enterprise Services
